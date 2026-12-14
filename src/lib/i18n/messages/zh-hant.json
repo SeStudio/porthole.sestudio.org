@@ -1,0 +1,208 @@
+{
+  "nav": {
+    "how": "運作方式",
+    "faq": "常見問題",
+    "security": "安全性",
+    "wishlist": "在 Steam 取得"
+  },
+  "meta": {
+    "homeTitle": "和遠方的好友一起玩區域網路遊戲 | Porthole",
+    "homeDescription": "透過網際網路玩區域網路遊戲，或把自己架設的遊戲伺服器分享給 Steam 好友。可透過 Steam 或房間代碼加入。無須連接埠轉送或公開 IP。",
+    "securityTitle": "隱私與安全性 - Porthole",
+    "securityDescription": "如果你分享個別連接埠，好友就可以使用他們接受的連接埠。在虛擬區域網路中，防火牆預設會封鎖常見服務。其他透過虛擬網路介面接受連線的服務仍可能供其他玩家存取。",
+    "ogAlt": "Porthole - 透過 Steam 分享本機連接埠"
+  },
+  "hero": {
+    "title": "和世界各地的朋友一起玩",
+    "titleAccent": "區網與自架遊戲",
+    "sub": "在自己的電腦上架設遊戲伺服器。如果遊戲需要在區域網路中搜尋伺服器，就開啟虛擬區域網路。好友可透過 Steam 好友名單或邀請碼加入你的 Porthole 房間。",
+    "ctaPrimary": "在 Steam 取得",
+    "ctaSecondary": "看看運作方式",
+    "note": "免費 · Windows · macOS · Linux / SteamOS（Steam Deck、Steam Frame）",
+    "badge": "現已在 Steam 上架",
+    "points": [
+      "免開連接埠",
+      "不用公網 IP"
+    ]
+  },
+  "how": {
+    "heading": "你的遊戲流量，透過 Steam 打通傳輸",
+    "body": "即使在 NAT 或 CGNAT 環境下也能架設遊戲伺服器，無須公用 IP，也不用在路由器上設定連接埠轉送。",
+    "steps": [
+      {
+        "title": "建立房間",
+        "body": "啟動遊戲伺服器，並分享它使用的連接埠。如果遊戲會在區域網路中搜尋其他玩家，可以改在房間裡啟用虛擬區域網路。"
+      },
+      {
+        "title": "邀請朋友",
+        "body": "朋友用一組簡短的分享碼，或直接從自己的 Steam 好友清單加入。"
+      },
+      {
+        "title": "一起開玩",
+        "body": "朋友接受分享的連接埠後，在遊戲中輸入 Porthole 顯示的位址即可連線。如果要透過區域網路遊玩，所有人先從房間加入虛擬區域網路，朋友就能在遊戲的區域網路伺服器清單中找到你的伺服器。"
+      }
+    ],
+    "diagram": {
+      "hostTitle": "你（主機）",
+      "hostGame": "遊戲伺服器",
+      "guestTitle": "朋友（訪客）",
+      "guestGame": "他的遊戲",
+      "network": "Steam 網路"
+    },
+    "alt": "Porthole 會透過 Steam 網路將好友連接至遊戲伺服器分享的連接埠。",
+    "motion": "播放示意圖動畫"
+  },
+  "features": {
+    "heading": "專為架設遊戲伺服器打造",
+    "items": [
+      {
+        "title": "遊戲伺服器連接埠",
+        "body": "分享遊戲伺服器使用的 TCP 或 UDP 連接埠。好友可以在自己的 Porthole 查看位址，並在遊戲中輸入該位址來連線。"
+      },
+      {
+        "title": "虛擬區域網路",
+        "body": "如果遊戲有區域網路伺服器清單，請啟用虛擬區域網路附加元件。好友加入同一個虛擬區域網路後，就能在清單中找到你的遊戲。"
+      },
+      {
+        "title": "自動偵測連接埠",
+        "body": "把 Porthole 指向執行中的遊戲，它就會找出遊戲正在監聽哪些連接埠，不必自己動手查。"
+      },
+      {
+        "title": "用分享碼或好友清單加入",
+        "body": "朋友只要一組簡短的分享碼，或直接從你的 Steam 好友清單，就能加入。"
+      },
+      {
+        "title": "房間設定",
+        "body": "房主可以設定房間密碼，也可以踢出或封鎖玩家。"
+      },
+      {
+        "title": "原生應用程式與 CLI",
+        "body": "在 Windows、macOS 與 Linux / SteamOS 上有清爽的系統匣應用程式，另外還有能寫進腳本的命令列。"
+      }
+    ]
+  },
+  "faq": {
+    "heading": "你想問的，都在這裡",
+    "items": [
+      {
+        "q": "我的朋友也要裝 Porthole 嗎？",
+        "a": "需要。好友安裝 Porthole 後即可加入你的房間。"
+      },
+      {
+        "q": "我需要開連接埠或公網 IP 嗎？",
+        "a": "即使在 NAT 或 CGNAT 環境下也能架設遊戲伺服器，無須公用 IP，也不用在路由器上設定連接埠轉送。"
+      },
+      {
+        "q": "我可以用它隔著網路玩區網遊戲嗎？",
+        "a": "如果遊戲有區域網路伺服器清單，請啟用虛擬區域網路附加元件。好友加入同一個虛擬區域網路後，就能在清單中找到你的遊戲。"
+      },
+      {
+        "q": "被我分享的人看得到我的網路或檔案嗎？",
+        "a": "如果你分享個別連接埠，好友就可以使用他們接受的連接埠。在虛擬區域網路中，防火牆預設會封鎖常見服務。其他透過虛擬網路介面接受連線的服務仍可能供其他玩家存取。"
+      },
+      {
+        "q": "延遲會怎樣？",
+        "a": "流量會透過 Steam 網路傳輸，走點對點直連，或是走 Valve 的中繼。延遲取決於玩家之間的網路路徑。"
+      },
+      {
+        "q": "真的免費嗎？",
+        "a": "免費。建立或加入遊戲都不用付費。選購的外觀套件只會改變 Porthole 的外觀。"
+      }
+    ]
+  },
+  "support": {
+    "body": "建立和加入遊戲都是免費的。購買裝飾包可以改變 Porthole 的外觀，也能支持後續開發。",
+    "upcoming": "即將推出",
+    "packs": {
+      "supporter": "支持 Porthole 的開發，幫你在房間裡的個人檔案添點金色。選個橫幅、配上頭像外框，讓名稱閃閃發亮，或是戴上 supporter 徽章，顯示你從哪天開始支持 Porthole。",
+      "halloween": "用五款幽靈主題背景、插畫徽章和兩款動態暱稱樣式，替 Porthole 增添萬聖節氣氛。",
+      "neon": "用霓虹燈管與合成波夕陽點亮你的 Porthole 房間，讓橫幅上的桌球來回彈跳。暱稱可以泛起紫色光暈，也能像老燈泡一樣忽明忽暗。",
+      "winter": "讓極光、飄雪和依序變色的燈串為你的 Porthole 房間增添冬意。挑個喜歡的頭像外框，也讓旁邊的暱稱閃耀星光。"
+    }
+  },
+  "security": {
+    "title": "隱私與安全性",
+    "intro": "如果你分享個別連接埠，好友就可以使用他們接受的連接埠。在虛擬區域網路中，防火牆預設會封鎖常見服務。其他透過虛擬網路介面接受連線的服務仍可能供其他玩家存取。",
+    "sections": [
+      {
+        "heading": "房間設定",
+        "body": "房主可以設定房間密碼，也可以踢出或封鎖玩家。離開房間即可中斷連線。"
+      },
+      {
+        "heading": "你的 IP 位址",
+        "body": "直接連線時，對方可以看到你的 IP 位址。若希望遊戲流量經由 Steam 轉送，請在連線設定中選擇\"強制中繼\"。"
+      },
+      {
+        "heading": "診斷報告",
+        "body": "依照預設，Porthole 會在傳送診斷報告前徵求你的同意。報告包含 Porthole 的記錄和記憶體數據，其中的 Steam ID 已遮蔽。報告只會傳送給開發者。"
+      }
+    ],
+    "backHome": "回首頁"
+  },
+  "downloads": {
+    "version": "版本",
+    "notes": "更新紀錄",
+    "source": "原始碼",
+    "macHelp": "如何在 macOS 上執行",
+    "macSteps": "將 Porthole 拖入「應用程式」並嘗試打開。如果 macOS 無法驗證，請關閉提示。在「系統設定」→「隱私權與安全性」中，按一下 Porthole 旁的「強制打開」並確認。",
+    "compatibility": "這是獨立版。同一大廳的所有玩家都必須使用獨立版，Steam 版玩家無法加入。"
+  },
+  "footer": {
+    "links": {
+      "security": "隱私與安全性",
+      "steam": "Steam 頁面",
+      "support": "支持我們",
+      "github": "GitHub",
+      "discord": "Discord",
+      "studio": "SeStudio",
+      "download": "下載"
+    },
+    "copyright": "© SeStudio"
+  },
+  "misc": {
+    "changeLanguage": "變更語言"
+  },
+  "demo": {
+    "heading": "一組分享碼，朋友就進來了",
+    "body": "朋友用一組簡短的分享碼，或直接從自己的 Steam 好友清單加入。",
+    "caption": "Porthole 正在架設遊戲伺服器，朋友透過 Steam 加入。",
+    "scene": {
+      "player": "玩家",
+      "lines": [
+        "嗨",
+        "你好",
+        "進來吧"
+      ],
+      "copy": "顯示並複製代碼，再傳給好友",
+      "paste": "貼上代碼即可加入房間",
+      "done": "開始遊戲吧",
+      "latency": "28 ms",
+      "status_hosting": "架設中",
+      "action_lobby_config": "房間設定",
+      "action_friends": "好友",
+      "action_leave": "離開",
+      "action_support": "支持我們",
+      "members_title": "成員",
+      "chat_title": "聊天",
+      "chat_input": "輸入訊息",
+      "action_send": "傳送",
+      "ports_sharing": "分享中",
+      "card_welcome": "歡迎使用 Porthole",
+      "welcome_intro": "透過 Steam 一起遊玩，選一項開始吧。",
+      "home_recent_empty": "你還沒有加入過任何人。加入過的房主會顯示在這裡。",
+      "card_join": "加入房間",
+      "join_code": "分享碼",
+      "action_join": "加入",
+      "join_tab_browser": "房間列表",
+      "discord_hosting": "正在架設 Minecraft",
+      "approve": "核准要使用的埠號",
+      "connect": "在遊戲中輸入本機位址",
+      "action_approve": "允許",
+      "action_approve_all": "全部允許",
+      "action_revoke": "收回",
+      "action_remap": "更改埠號",
+      "action_broadcast_all": "全部廣播",
+      "action_session_approvals": "已允許 (0)"
+    }
+  }
+}

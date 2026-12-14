@@ -1,0 +1,208 @@
+{
+  "nav": {
+    "how": "Nasıl çalışır",
+    "faq": "SSS",
+    "security": "Güvenlik",
+    "wishlist": "Steam'de edin"
+  },
+  "meta": {
+    "homeTitle": "Arkadaşlarınla internet üzerinden LAN oyunları oyna | Porthole",
+    "homeDescription": "İnternet üzerinden LAN oyunları oynayın veya kendi oyun sunucunuzu Steam arkadaşlarınızla paylaşın. Steam'den ya da lobi koduyla katılın. Port yönlendirme veya genel IP gerekmez.",
+    "securityTitle": "Gizlilik ve güvenlik - Porthole",
+    "securityDescription": "Tek tek port paylaştığında arkadaşların kabul ettikleri portları kullanabilir. Sanal LAN’da güvenlik duvarı yaygın hizmetleri varsayılan olarak engeller. Sanal ağ arayüzünden bağlantı kabul eden diğer hizmetlere lobideki oyuncular erişebilir.",
+    "ogAlt": "Porthole - Steam üzerinden yerel port paylaşımı"
+  },
+  "hero": {
+    "title": "LAN ve kendi barındırdığın oyunları",
+    "titleAccent": "her yerdeki arkadaşlarınla oyna",
+    "sub": "Oyun sunucunu kendi bilgisayarında çalıştır. Oyun yerel ağdaki sunucuları arıyorsa sanal LAN'ı aç. Arkadaşların Porthole lobine Steam üzerinden veya bir kodla katılabilir.",
+    "ctaPrimary": "Steam'de edin",
+    "ctaSecondary": "Nasıl çalıştığını gör",
+    "note": "Ücretsiz · Windows · macOS · Linux / SteamOS (Steam Deck, Steam Frame)",
+    "badge": "Steam'de yayında",
+    "points": [
+      "Port yönlendirme yok",
+      "Genel IP yok"
+    ]
+  },
+  "how": {
+    "heading": "Oyun trafiğin, Steam üzerinden tünellenir",
+    "body": "NAT veya CGNAT arkasında bile sunucu kurabilirsin. Genel IP adresine veya yönlendiricide port yönlendirmeye gerek yok.",
+    "steps": [
+      {
+        "title": "Bir lobi oluştur",
+        "body": "Oyun sunucunu başlat ve kullandığı portu paylaş. Oyun diğer oyuncuları yerel ağda arıyorsa lobide sanal LAN’ı etkinleştir."
+      },
+      {
+        "title": "Arkadaşlarını davet et",
+        "body": "Arkadaşların kısa bir paylaşım koduyla ya da kendi Steam arkadaş listelerinden katılır."
+      },
+      {
+        "title": "Birlikte oyna",
+        "body": "Arkadaşların paylaşılan portu kabul edip Porthole’da gördükleri adresi oyuna girer. LAN üzerinden oynamak için hepiniz lobiden sanal LAN’a bağlanın. Arkadaşların sunucunu oyunun yerel sunucu listesinde bulabilir."
+      }
+    ],
+    "diagram": {
+      "hostTitle": "Sen (ev sahibi)",
+      "hostGame": "Oyun sunucusu",
+      "guestTitle": "Arkadaş (misafir)",
+      "guestGame": "Onların oyunu",
+      "network": "Steam ağı"
+    },
+    "alt": "Porthole, arkadaşını Steam ağı üzerinden oyun sunucusunun paylaşılan portuna bağlar.",
+    "motion": "Şemayı canlandır"
+  },
+  "features": {
+    "heading": "Gerçek oyun barındırmak için tasarlandı",
+    "items": [
+      {
+        "title": "Oyun sunucusunun portları",
+        "body": "Oyun sunucunun kullandığı TCP veya UDP portunu paylaş. Arkadaşların kendi Porthole uygulamalarında gördükleri adresi oyuna girerek bağlanabilir."
+      },
+      {
+        "title": "Sanal LAN",
+        "body": "Oyunda LAN sunucularının listesi varsa sanal LAN eklentisini aç. Aynı sanal LAN'a katılan arkadaşların oyununu sunucu listesinde bulabilir."
+      },
+      {
+        "title": "Otomatik port algılama",
+        "body": "Porthole'u çalışan bir oyuna yönelt; dinlediği portları kendisi bulur. Elle arama derdi yok."
+      },
+      {
+        "title": "Kodla ya da arkadaş listesiyle katılım",
+        "body": "Arkadaşların kısa bir paylaşım koduyla ya da doğrudan Steam arkadaş listenden katılır."
+      },
+      {
+        "title": "Lobi ayarları",
+        "body": "Lobi sahibi parola belirleyebilir, oyuncuları lobiden atabilir veya yasaklayabilir."
+      },
+      {
+        "title": "Yerel uygulama ve CLI",
+        "body": "Windows, macOS ve Linux / SteamOS için sade bir tepsi uygulaması, üstüne betiklerle kullanabileceğin bir komut satırı."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Aklına takılanlar",
+    "items": [
+      {
+        "q": "Arkadaşlarımın da Porthole'a ihtiyacı var mı?",
+        "a": "Evet. Arkadaşların Porthole’u kurup lobine katılır."
+      },
+      {
+        "q": "Port yönlendirmeye ya da genel IP'ye ihtiyacım var mı?",
+        "a": "NAT veya CGNAT arkasında bile sunucu kurabilirsin. Genel IP adresine veya yönlendiricide port yönlendirmeye gerek yok."
+      },
+      {
+        "q": "Bununla LAN oyunlarını internet üzerinden oynayabilir miyim?",
+        "a": "Oyunda LAN sunucularının listesi varsa sanal LAN eklentisini aç. Aynı sanal LAN'a katılan arkadaşların oyununu sunucu listesinde bulabilir."
+      },
+      {
+        "q": "Paylaştığım kişiler ağımı ya da dosyalarımı görebilir mi?",
+        "a": "Tek tek port paylaştığında arkadaşların kabul ettikleri portları kullanabilir. Sanal LAN’da güvenlik duvarı yaygın hizmetleri varsayılan olarak engeller. Sanal ağ arayüzünden bağlantı kabul eden diğer hizmetlere lobideki oyuncular erişebilir."
+      },
+      {
+        "q": "Gecikme ne olur?",
+        "a": "Trafik, Steam ağı üzerinden akar - ya doğrudan eşler arası ya da Valve'ın relay ağı üzerinden. Gecikme, bağlantının oyuncular arasında izlediği yola bağlıdır."
+      },
+      {
+        "q": "Gerçekten ücretsiz mi?",
+        "a": "Evet. Oyun kurmak ve arkadaşlarının oyununa katılmak ücretsiz. İsteğe bağlı paketler yalnızca Porthole'un görünümünü değiştirir."
+      }
+    ]
+  },
+  "support": {
+    "body": "Oyun kurmak ve oyunlara katılmak ücretsizdir. Bu paketlerle Porthole'un görünümünü değiştirebilir ve geliştirilmesine destek olabilirsin.",
+    "upcoming": "Yakında",
+    "packs": {
+      "supporter": "Porthole'un geliştirilmesine destek ol, lobi profiline altın bir dokunuş kat. Bir banner ve avatar çerçevesi seç, adını parlat veya paketi ne zaman aldığını Supporter rozetinde göster.",
+      "halloween": "Beş ürkütücü arka plan, resimli rozetler ve iki hareketli ad stiliyle Porthole'u Cadılar Bayramı'na hazırlayın.",
+      "neon": "Porthole lobine neon tüpler, synthwave tarzı bir gün batımı ve masa tenisi animasyonlu bir banner ekle. Adın mor bir ışıkla parlasın ya da eski bir ampul gibi titreşsin.",
+      "winter": "Kutup ışıkları, yağan kar ve renk değiştiren ışıklarla Porthole lobinize kış havası katın. Avatarınıza bir çerçeve seçin, yanındaki adınız yıldız gibi parlasın."
+    }
+  },
+  "security": {
+    "title": "Gizlilik ve güvenlik",
+    "intro": "Tek tek port paylaştığında arkadaşların kabul ettikleri portları kullanabilir. Sanal LAN’da güvenlik duvarı yaygın hizmetleri varsayılan olarak engeller. Sanal ağ arayüzünden bağlantı kabul eden diğer hizmetlere lobideki oyuncular erişebilir.",
+    "sections": [
+      {
+        "heading": "Lobi ayarları",
+        "body": "Lobi sahibi parola belirleyebilir, oyuncuları lobiden atabilir veya yasaklayabilir. Bağlantıyı kesmek için lobiden ayrıl."
+      },
+      {
+        "heading": "IP adresin",
+        "body": "Doğrudan bağlantıda diğer oyuncu IP adresini görebilir. Oyun trafiğini Steam üzerinden yönlendirmek için bağlantı ayarlarından \"Aktarımı zorla\" seçeneğini seç."
+      },
+      {
+        "heading": "Tanılama raporları",
+        "body": "Varsayılan ayarlarda Porthole, tanılama raporu göndermeden önce iznini ister. Rapor, Porthole'un günlüğünü ve bellek verilerini içerir. Steam kimlikleri gizlenir. Rapor yalnızca geliştiriciye gider."
+      }
+    ],
+    "backHome": "Ana sayfaya dön"
+  },
+  "downloads": {
+    "version": "Sürüm",
+    "notes": "Değişiklikler",
+    "source": "Kaynak kodu",
+    "macHelp": "macOS’te nasıl açılır?",
+    "macSteps": "Porthole’u Uygulamalar’a sürükleyip açmayı deneyin. macOS doğrulayamazsa uyarıyı kapatın. Sistem Ayarları → Gizlilik ve Güvenlik bölümünde Porthole’un yanındaki “Yine de Aç” seçeneğine tıklayıp onaylayın.",
+    "compatibility": "Bu bağımsız sürümdür. Lobideki herkes bu sürümü kullanmalıdır. Steam sürümüyle lobiye katılamazsınız."
+  },
+  "footer": {
+    "links": {
+      "security": "Gizlilik ve güvenlik",
+      "steam": "Steam sayfası",
+      "support": "Bize destek ol",
+      "github": "GitHub",
+      "discord": "Discord",
+      "studio": "SeStudio",
+      "download": "İndir"
+    },
+    "copyright": "© SeStudio"
+  },
+  "misc": {
+    "changeLanguage": "Dili değiştir"
+  },
+  "demo": {
+    "heading": "Tek bir paylaşım kodu, arkadaşın oyunda",
+    "body": "Arkadaşların kısa bir paylaşım koduyla ya da kendi Steam arkadaş listelerinden katılır.",
+    "caption": "Porthole bir oyun sunucusu barındırırken bir arkadaş Steam üzerinden katılıyor.",
+    "scene": {
+      "player": "Oyuncu",
+      "lines": [
+        "selam",
+        "merhaba",
+        "hadi gel"
+      ],
+      "copy": "Kodu göster ve arkadaşın için kopyala",
+      "paste": "Katılmak için kodu yapıştır",
+      "done": "Oyuna başlayabilirsin",
+      "latency": "28 ms",
+      "status_hosting": "Barındırılıyor",
+      "action_lobby_config": "Lobi ayarları",
+      "action_friends": "Arkadaşlar",
+      "action_leave": "Ayrıl",
+      "action_support": "Bize destek ol",
+      "members_title": "Üyeler",
+      "chat_title": "Sohbet",
+      "chat_input": "mesaj",
+      "action_send": "Gönder",
+      "ports_sharing": "Paylaşılıyor",
+      "card_welcome": "Porthole'a hoş geldin",
+      "welcome_intro": "Steam üzerinden birlikte oyna. Başlamak için birini seç.",
+      "home_recent_empty": "Henüz kimseye katılmadın. Katıldığın ev sahipleri burada görünür.",
+      "card_join": "Lobiye katıl",
+      "join_code": "Paylaşım kodu",
+      "action_join": "Katıl",
+      "join_tab_browser": "Lobi listesi",
+      "discord_hosting": "Minecraft oyununa ev sahipliği yapıyor",
+      "approve": "Kullanmak istediğin portları onayla",
+      "connect": "Oyuna yerel adresi gir",
+      "action_approve": "Onayla",
+      "action_approve_all": "Tümünü onayla",
+      "action_revoke": "Geri çek",
+      "action_remap": "Yeniden ata",
+      "action_broadcast_all": "Tümünü yayınla",
+      "action_session_approvals": "Onaylananlar (0)"
+    }
+  }
+}

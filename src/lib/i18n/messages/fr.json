@@ -1,0 +1,208 @@
+{
+  "nav": {
+    "how": "Fonctionnement",
+    "faq": "FAQ",
+    "security": "Sécurité",
+    "wishlist": "Obtenir sur Steam"
+  },
+  "meta": {
+    "homeTitle": "Jouez en réseau local avec vos amis par Internet | Porthole",
+    "homeDescription": "Jouez en LAN par Internet ou partagez votre serveur avec vos amis Steam. Rejoignez un salon via Steam ou avec son code. Pas besoin de rediriger des ports ni d'avoir une adresse IP publique.",
+    "securityTitle": "Confidentialité et sécurité - Porthole",
+    "securityDescription": "Si vous partagez des ports, vos amis peuvent utiliser ceux qu’ils acceptent. Sur le LAN virtuel, le pare-feu bloque les services courants par défaut. Les autres services qui acceptent des connexions sur l’interface virtuelle peuvent être accessibles aux autres joueurs.",
+    "ogAlt": "Porthole - partage de ports locaux via Steam"
+  },
+  "hero": {
+    "title": "Jouez à vos jeux en réseau local et auto-hébergés avec",
+    "titleAccent": "des amis, où qu'ils soient",
+    "sub": "Lancez un serveur de jeu sur votre PC. Si le jeu cherche des serveurs sur le réseau local, activez le LAN virtuel. Vos amis rejoignent votre salon Porthole via Steam ou avec un code.",
+    "ctaPrimary": "Obtenir sur Steam",
+    "ctaSecondary": "Voir le fonctionnement",
+    "note": "Gratuit · Windows · macOS · Linux / SteamOS (Steam Deck, Steam Frame)",
+    "badge": "Disponible sur Steam",
+    "points": [
+      "Sans redirection de ports",
+      "Sans IP publique"
+    ]
+  },
+  "how": {
+    "heading": "Le trafic de votre jeu, acheminé via Steam",
+    "body": "Porthole fonctionne aussi derrière un NAT ou un CGNAT. Vous n’avez besoin ni d’une adresse IP publique ni d’une redirection de port sur votre routeur.",
+    "steps": [
+      {
+        "title": "Créez un salon",
+        "body": "Lancez votre serveur de jeu et partagez son port. Si le jeu cherche les autres joueurs sur le réseau local, activez plutôt le LAN virtuel dans le salon."
+      },
+      {
+        "title": "Invitez vos amis",
+        "body": "Vos amis vous rejoignent avec un court code de partage ou depuis leur liste d'amis Steam."
+      },
+      {
+        "title": "Jouez ensemble",
+        "body": "Vos amis acceptent le port partagé et saisissent dans le jeu l’adresse indiquée par Porthole. Pour jouer en LAN, tout le monde rejoint le LAN virtuel depuis le salon. Vos amis retrouvent ensuite votre serveur dans la liste LAN du jeu."
+      }
+    ],
+    "diagram": {
+      "hostTitle": "Vous (hôte)",
+      "hostGame": "Serveur de jeu",
+      "guestTitle": "Ami (invité)",
+      "guestGame": "Son jeu",
+      "network": "Réseau de Steam"
+    },
+    "alt": "Porthole relie un ami au port du serveur de jeu via le réseau Steam.",
+    "motion": "Animer le schéma"
+  },
+  "features": {
+    "heading": "Conçu pour héberger de vrais serveurs de jeu",
+    "items": [
+      {
+        "title": "Ports du serveur de jeu",
+        "body": "Partagez le port TCP ou UDP de votre serveur de jeu. Pour vous rejoindre, vos amis saisissent dans le jeu l’adresse que leur indique Porthole."
+      },
+      {
+        "title": "LAN virtuel",
+        "body": "Si le jeu propose une liste de serveurs LAN, activez le module de LAN virtuel. Vos amis pourront trouver votre partie dans cette liste en rejoignant le même LAN virtuel."
+      },
+      {
+        "title": "Détection automatique des ports",
+        "body": "Pointez Porthole vers un jeu en cours et il repère les ports sur lesquels il écoute. Aucune recherche manuelle."
+      },
+      {
+        "title": "Rejoindre par code ou liste d'amis",
+        "body": "Vos amis vous rejoignent avec un court code de partage ou directement depuis votre liste d'amis Steam."
+      },
+      {
+        "title": "Paramètres du salon",
+        "body": "Vous pouvez protéger votre salon par un mot de passe. L’hôte peut expulser ou bannir des joueurs du salon."
+      },
+      {
+        "title": "Application native et CLI",
+        "body": "Une application soignée logée dans la zone de notification pour Windows, macOS et Linux / SteamOS, plus une ligne de commande scriptable."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Vos questions, nos réponses",
+    "items": [
+      {
+        "q": "Mes amis ont-ils aussi besoin de Porthole ?",
+        "a": "Oui. Vos amis installent Porthole et rejoignent votre salon."
+      },
+      {
+        "q": "Ai-je besoin d'une redirection de ports ou d'une IP publique ?",
+        "a": "Porthole fonctionne aussi derrière un NAT ou un CGNAT. Vous n’avez besoin ni d’une adresse IP publique ni d’une redirection de port sur votre routeur."
+      },
+      {
+        "q": "Puis-je m'en servir pour jouer à des jeux en réseau local par internet ?",
+        "a": "Si le jeu propose une liste de serveurs LAN, activez le module de LAN virtuel. Vos amis pourront trouver votre partie dans cette liste en rejoignant le même LAN virtuel."
+      },
+      {
+        "q": "Les personnes avec qui je partage peuvent-elles voir mon réseau ou mes fichiers ?",
+        "a": "Si vous partagez des ports, vos amis peuvent utiliser ceux qu’ils acceptent. Sur le LAN virtuel, le pare-feu bloque les services courants par défaut. Les autres services qui acceptent des connexions sur l’interface virtuelle peuvent être accessibles aux autres joueurs."
+      },
+      {
+        "q": "Et la latence ?",
+        "a": "Le trafic passe par le réseau de Steam, soit directement en pair à pair, soit via le relais de Valve. La latence dépend du trajet entre les joueurs."
+      },
+      {
+        "q": "C'est vraiment gratuit ?",
+        "a": "Oui, c'est entièrement gratuit."
+      }
+    ]
+  },
+  "support": {
+    "body": "Vous pouvez héberger une partie ou rejoindre vos amis gratuitement. Ces packs vous permettent de personnaliser Porthole et de soutenir son développement.",
+    "upcoming": "Bientôt disponible",
+    "packs": {
+      "supporter": "Soutenez Porthole et donnez une touche dorée à votre profil dans le salon. Choisissez une bannière et un cadre d'avatar, faites scintiller votre pseudo ou affichez la date d’obtention du pack sur votre badge Supporter.",
+      "halloween": "Mettez Porthole aux couleurs d’Halloween avec cinq arrière-plans hantés, des badges illustrés et deux styles de nom animés.",
+      "neon": "Décorez votre salon Porthole de néons et d’un coucher de soleil synthwave. Sur votre bannière, deux raquettes échangent une balle de ping-pong. Votre pseudo s’illumine en violet ou vacille comme une vieille ampoule.",
+      "winter": "Un air d’hiver s’installe dans votre salon Porthole avec des aurores boréales, de la neige et une guirlande lumineuse. Encadrez votre avatar et faites scintiller votre pseudo."
+    }
+  },
+  "security": {
+    "title": "Confidentialité et sécurité",
+    "intro": "Si vous partagez des ports, vos amis peuvent utiliser ceux qu’ils acceptent. Sur le LAN virtuel, le pare-feu bloque les services courants par défaut. Les autres services qui acceptent des connexions sur l’interface virtuelle peuvent être accessibles aux autres joueurs.",
+    "sections": [
+      {
+        "heading": "Paramètres du salon",
+        "body": "Vous pouvez protéger votre salon par un mot de passe. L’hôte peut expulser ou bannir des joueurs du salon. Quittez le salon pour vous déconnecter."
+      },
+      {
+        "heading": "Votre adresse IP",
+        "body": "Lors d’une connexion directe, l’autre joueur peut voir votre adresse IP. Choisissez \"Forcer le relais\" dans les paramètres de connexion pour que le trafic du jeu passe toujours par les relais de Steam."
+      },
+      {
+        "heading": "Rapports de diagnostic",
+        "body": "Par défaut, Porthole vous demande votre accord avant d’envoyer un rapport de diagnostic. Le rapport contient le journal de Porthole et des données sur la mémoire utilisée par l’application. Les identifiants Steam sont masqués. Seul le développeur reçoit le rapport."
+      }
+    ],
+    "backHome": "Retour à l'accueil"
+  },
+  "downloads": {
+    "version": "Version",
+    "notes": "Notes de version",
+    "source": "Code source",
+    "macHelp": "Lancer Porthole sur macOS",
+    "macSteps": "Glissez Porthole dans Applications et ouvrez-le. Si macOS ne peut pas le vérifier, fermez l’alerte. Dans Réglages Système → Confidentialité et sécurité, cliquez sur « Ouvrir quand même » à côté de Porthole et confirmez.",
+    "compatibility": "Voici la version autonome. Tous les joueurs du salon doivent l’utiliser. La version Steam ne permet pas de rejoindre ce salon."
+  },
+  "footer": {
+    "links": {
+      "security": "Confidentialité et sécurité",
+      "steam": "Page Steam",
+      "support": "Nous soutenir",
+      "github": "GitHub",
+      "discord": "Discord",
+      "studio": "SeStudio",
+      "download": "Télécharger"
+    },
+    "copyright": "© SeStudio"
+  },
+  "misc": {
+    "changeLanguage": "Changer de langue"
+  },
+  "demo": {
+    "heading": "Un code de partage, et votre ami est de la partie",
+    "body": "Vos amis vous rejoignent avec un court code de partage ou depuis leur liste d'amis Steam.",
+    "caption": "Porthole héberge un serveur de jeu pendant qu'un ami le rejoint via Steam.",
+    "scene": {
+      "player": "Joueur",
+      "lines": [
+        "salut",
+        "coucou",
+        "viens jouer"
+      ],
+      "copy": "Affichez le code et copiez-le pour un ami",
+      "paste": "Collez le code pour rejoindre le salon",
+      "done": "À vous de jouer",
+      "latency": "28 ms",
+      "status_hosting": "Hébergement",
+      "action_lobby_config": "Paramètres du salon",
+      "action_friends": "Amis",
+      "action_leave": "Quitter",
+      "action_support": "Nous soutenir",
+      "members_title": "Membres",
+      "chat_title": "Discussion",
+      "chat_input": "message",
+      "action_send": "Envoyer",
+      "ports_sharing": "Partage",
+      "card_welcome": "Bienvenue sur Porthole",
+      "welcome_intro": "Jouez ensemble via Steam. Choisissez une option pour commencer.",
+      "home_recent_empty": "Vous n'avez encore rejoint personne. Les hôtes que vous rejoignez apparaîtront ici.",
+      "card_join": "Rejoindre un salon",
+      "join_code": "Code de partage",
+      "action_join": "Rejoindre",
+      "join_tab_browser": "Navigateur de salons",
+      "discord_hosting": "Héberge Minecraft",
+      "approve": "Approuvez les ports que vous voulez utiliser",
+      "connect": "Saisissez l’adresse locale dans le jeu",
+      "action_approve": "Approuver",
+      "action_approve_all": "Tout approuver",
+      "action_revoke": "Révoquer",
+      "action_remap": "Remapper",
+      "action_broadcast_all": "Tout diffuser",
+      "action_session_approvals": "Approuvés (0)"
+    }
+  }
+}

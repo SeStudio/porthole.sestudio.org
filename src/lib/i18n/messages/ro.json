@@ -1,0 +1,208 @@
+{
+  "nav": {
+    "how": "Cum funcționează",
+    "faq": "Întrebări frecvente",
+    "security": "Securitate",
+    "wishlist": "Ia-l de pe Steam"
+  },
+  "meta": {
+    "homeTitle": "Joacă în LAN cu prietenii prin internet | Porthole",
+    "homeDescription": "Joacă prin LAN pe internet sau partajează-ți serverul cu prietenii de pe Steam. Intră prin Steam ori cu un cod de lobby. Nu ai nevoie de redirecționare de porturi sau de IP public.",
+    "securityTitle": "Confidențialitate și securitate - Porthole",
+    "securityDescription": "Când partajezi porturi individuale, prietenii tăi le pot folosi pe cele pe care le acceptă. În rețeaua LAN virtuală, firewallul blochează implicit serviciile uzuale. Alte servicii care acceptă conexiuni pe interfața virtuală pot fi accesibile celorlalți jucători.",
+    "ogAlt": "Porthole - partajare de porturi locale prin Steam"
+  },
+  "hero": {
+    "title": "Joacă jocuri de LAN și găzduite local cu",
+    "titleAccent": "prietenii de oriunde",
+    "sub": "Pornește un server de joc pe calculatorul tău. Dacă jocul caută servere în rețeaua locală, activează rețeaua LAN virtuală. Prietenii pot intra în lobby-ul tău Porthole prin Steam sau cu un cod.",
+    "ctaPrimary": "Ia-l de pe Steam",
+    "ctaSecondary": "Vezi cum funcționează",
+    "note": "Gratuit · Windows · macOS · Linux / SteamOS (Steam Deck, Steam Frame)",
+    "badge": "Disponibil pe Steam",
+    "points": [
+      "Fără redirecționarea porturilor",
+      "Fără IP public"
+    ]
+  },
+  "how": {
+    "heading": "Traficul jocului tău, tunelat prin Steam",
+    "body": "Poți găzdui un server chiar și în spatele NAT sau CGNAT, fără adresă IP publică și fără să redirecționezi porturi.",
+    "steps": [
+      {
+        "title": "Creează un lobby",
+        "body": "Pornește serverul de joc și partajează portul pe care îl folosește. Dacă jocul caută alți jucători în rețeaua locală, activează rețeaua LAN virtuală în lobby."
+      },
+      {
+        "title": "Îți inviți prietenii",
+        "body": "Prietenii intră cu un cod scurt de invitație sau din propria listă de prieteni Steam."
+      },
+      {
+        "title": "Jucați împreună",
+        "body": "Prietenii acceptă portul partajat și introduc în joc adresa afișată de Porthole. Pentru jocul în LAN, conectați-vă cu toții din lobby la rețeaua LAN virtuală. Prietenii vor găsi serverul tău în lista de servere locale din joc."
+      }
+    ],
+    "diagram": {
+      "hostTitle": "Tu (gazdă)",
+      "hostGame": "Server de joc",
+      "guestTitle": "Prieten (invitat)",
+      "guestGame": "Jocul lui",
+      "network": "Rețeaua Steam"
+    },
+    "alt": "Porthole conectează un prieten la portul partajat al serverului de joc prin rețeaua Steam.",
+    "motion": "Animează schema"
+  },
+  "features": {
+    "heading": "Gândit pentru găzduire de jocuri pe bune",
+    "items": [
+      {
+        "title": "Porturile serverului de joc",
+        "body": "Partajează portul TCP sau UDP al serverului de joc. Prietenii se pot conecta introducând în joc adresa afișată în aplicația lor Porthole."
+      },
+      {
+        "title": "LAN virtual",
+        "body": "Dacă jocul are o listă de servere LAN, activează modulul de LAN virtual. Prietenii din aceeași rețea LAN virtuală pot găsi jocul în listă."
+      },
+      {
+        "title": "Detectare automată a porturilor",
+        "body": "Îndrepți Porthole spre un joc pornit și acesta găsește porturile pe care ascultă. Fără căutări manuale."
+      },
+      {
+        "title": "Intri cu un cod sau din lista de prieteni",
+        "body": "Prietenii intră cu un cod scurt de invitație sau direct din lista ta de prieteni Steam."
+      },
+      {
+        "title": "Setările lobby-ului",
+        "body": "Gazda poate seta o parolă pentru lobby și poate elimina sau bloca jucători."
+      },
+      {
+        "title": "Aplicație nativă și CLI",
+        "body": "O aplicație curată în bara de sistem pentru Windows, macOS și Linux / SteamOS, plus o linie de comandă pentru scripturi."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Întrebări, cu răspunsuri",
+    "items": [
+      {
+        "q": "Le trebuie și prietenilor mei Porthole?",
+        "a": "Da. Prietenii tăi instalează Porthole și intră în lobby-ul tău."
+      },
+      {
+        "q": "Am nevoie de redirecționarea porturilor sau de un IP public?",
+        "a": "Poți găzdui un server chiar și în spatele NAT sau CGNAT, fără adresă IP publică și fără să redirecționezi porturi."
+      },
+      {
+        "q": "Pot juca jocuri de LAN pe internet cu el?",
+        "a": "Dacă jocul are o listă de servere LAN, activează modulul de LAN virtual. Prietenii din aceeași rețea LAN virtuală pot găsi jocul în listă."
+      },
+      {
+        "q": "Pot cei cu care partajez să-mi vadă rețeaua sau fișierele?",
+        "a": "Când partajezi porturi individuale, prietenii tăi le pot folosi pe cele pe care le acceptă. În rețeaua LAN virtuală, firewallul blochează implicit serviciile uzuale. Alte servicii care acceptă conexiuni pe interfața virtuală pot fi accesibile celorlalți jucători."
+      },
+      {
+        "q": "Cum stă treaba cu latența?",
+        "a": "Jocul transmite datele direct între jucători sau prin serverele releu Valve. Latența depinde de traseul conexiunii."
+      },
+      {
+        "q": "Chiar este gratuit?",
+        "a": "Da. Poți găzdui un joc sau te poți alătura prietenilor gratuit. Pachetele opționale schimbă doar aspectul aplicației."
+      }
+    ]
+  },
+  "support": {
+    "body": "Poți găzdui jocuri și te poți alătura prietenilor gratuit. Aceste pachete schimbă aspectul Porthole și susțin dezvoltarea aplicației.",
+    "upcoming": "În curând",
+    "packs": {
+      "supporter": "Susține dezvoltarea Porthole și adaugă o notă aurie profilului tău din lobby. Alege un banner și o ramă de avatar, fă-ți numele să strălucească sau arată pe insigna Supporter de când ai pachetul.",
+      "halloween": "Pregătește Porthole pentru Halloween cu cinci fundaluri bântuite, insigne ilustrate și două stiluri animate pentru nume.",
+      "neon": "Tuburi de neon, un apus synthwave și un meci de ping-pong pe bannerul tău din lobby-ul Porthole. Numele tău poate străluci în violet sau pâlpâi ca un bec vechi.",
+      "winter": "Adu iarna în lobby-ul tău Porthole cu aurore boreale, ninsoare și un șir de luminițe care își schimbă culoarea. Alege o ramă pentru avatar și fă-ți numele să strălucească."
+    }
+  },
+  "security": {
+    "title": "Confidențialitate și securitate",
+    "intro": "Când partajezi porturi individuale, prietenii tăi le pot folosi pe cele pe care le acceptă. În rețeaua LAN virtuală, firewallul blochează implicit serviciile uzuale. Alte servicii care acceptă conexiuni pe interfața virtuală pot fi accesibile celorlalți jucători.",
+    "sections": [
+      {
+        "heading": "Setările lobby-ului",
+        "body": "Gazda poate seta o parolă pentru lobby și poate elimina sau bloca jucători. Ieși din lobby pentru a te deconecta."
+      },
+      {
+        "heading": "Adresa ta IP",
+        "body": "La o conexiune directă, celălalt jucător îți poate vedea adresa IP. Alege \"Forțează prin Steam\" în setările conexiunii pentru a trimite traficul jocului prin Steam."
+      },
+      {
+        "heading": "Rapoarte de diagnosticare",
+        "body": "În mod implicit, Porthole îți cere acordul înainte să trimită un raport de diagnosticare. Raportul conține jurnalul Porthole și datele despre memorie, cu ID-urile Steam mascate. Ajunge doar la dezvoltator."
+      }
+    ],
+    "backHome": "Înapoi la pagina principală"
+  },
+  "downloads": {
+    "version": "Versiune",
+    "notes": "Modificări",
+    "source": "Cod sursă",
+    "macHelp": "Cum deschizi pe macOS",
+    "macSteps": "Trage Porthole în Aplicații și încearcă să-l deschizi. Dacă macOS nu poate verifica aplicația, închide alerta. În Configurări sistem → Intimitate și securitate, permite deschiderea Porthole și confirmă.",
+    "compatibility": "Aceasta este versiunea independentă. Toți jucătorii din lobby trebuie să o folosească. Cei cu versiunea Steam nu se pot alătura."
+  },
+  "footer": {
+    "links": {
+      "security": "Confidențialitate și securitate",
+      "steam": "Pagina de Steam",
+      "support": "Susține-ne",
+      "github": "GitHub",
+      "discord": "Discord",
+      "studio": "SeStudio",
+      "download": "Descarcă"
+    },
+    "copyright": "© SeStudio"
+  },
+  "misc": {
+    "changeLanguage": "Schimbă limba"
+  },
+  "demo": {
+    "heading": "Un cod de invitație și prietenul tău e conectat",
+    "body": "Prietenii intră cu un cod scurt de invitație sau din propria listă de prieteni Steam.",
+    "caption": "Porthole găzduiește un server de joc în timp ce un prieten intră prin Steam.",
+    "scene": {
+      "player": "Jucător",
+      "lines": [
+        "salut",
+        "bună",
+        "hai, intră"
+      ],
+      "copy": "Afișează codul și copiază-l pentru un prieten",
+      "paste": "Lipește codul pentru a intra",
+      "done": "Puteți începe jocul",
+      "latency": "28 ms",
+      "status_hosting": "Găzduire",
+      "action_lobby_config": "Setări lobby",
+      "action_friends": "Prieteni",
+      "action_leave": "Părăsește",
+      "action_support": "Susține-ne",
+      "members_title": "Membri",
+      "chat_title": "Chat",
+      "chat_input": "mesaj",
+      "action_send": "Trimite",
+      "ports_sharing": "Se partajează",
+      "card_welcome": "Bun venit în Porthole",
+      "welcome_intro": "Joacă împreună prin Steam. Alege o variantă ca să începi.",
+      "home_recent_empty": "Încă nu ai intrat la nimeni. Gazdele la care intri apar aici.",
+      "card_join": "Intră într-un lobby",
+      "join_code": "Cod de intrare",
+      "action_join": "Intră",
+      "join_tab_browser": "Listă de lobby-uri",
+      "discord_hosting": "Găzduiește Minecraft",
+      "approve": "Aprobă porturile pe care vrei să le folosești",
+      "connect": "Introdu adresa locală în joc",
+      "action_approve": "Aprobă",
+      "action_approve_all": "Aprobă tot",
+      "action_revoke": "Retrage",
+      "action_remap": "Schimbă portul",
+      "action_broadcast_all": "Difuzează tot",
+      "action_session_approvals": "Aprobate (0)"
+    }
+  }
+}

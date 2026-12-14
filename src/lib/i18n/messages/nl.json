@@ -1,0 +1,208 @@
+{
+  "nav": {
+    "how": "Hoe het werkt",
+    "faq": "FAQ",
+    "security": "Beveiliging",
+    "wishlist": "Nu op Steam"
+  },
+  "meta": {
+    "homeTitle": "Speel LAN-games met vrienden via internet | Porthole",
+    "homeDescription": "Speel LAN-games via internet of deel je eigen gameserver met Steam-vrienden. Doe mee via Steam of met een lobbycode. Portforwarding en een openbaar IP-adres zijn niet nodig.",
+    "securityTitle": "Privacy en beveiliging - Porthole",
+    "securityDescription": "Als je afzonderlijke poorten deelt, kunnen je vrienden de poorten gebruiken die ze accepteren. Op het virtuele LAN blokkeert de firewall standaard veelgebruikte diensten. Andere diensten die verbindingen via de virtuele netwerkinterface accepteren, kunnen voor medespelers bereikbaar zijn.",
+    "ogAlt": "Porthole - lokale poorten delen via Steam"
+  },
+  "hero": {
+    "title": "Speel LAN- en zelfgehoste games met",
+    "titleAccent": "vrienden waar ook ter wereld",
+    "sub": "Start een gameserver op je eigen pc. Zoekt het spel naar servers op het lokale netwerk, zet dan het virtuele LAN aan. Je vrienden kunnen via Steam of met een code meedoen in je Porthole-lobby.",
+    "ctaPrimary": "Haal het op Steam",
+    "ctaSecondary": "Bekijk hoe het werkt",
+    "note": "Gratis · Windows · macOS · Linux / SteamOS (Steam Deck, Steam Frame)",
+    "badge": "Beschikbaar op Steam",
+    "points": [
+      "Geen port forwarding",
+      "Geen publiek IP"
+    ]
+  },
+  "how": {
+    "heading": "Je gameverkeer, getunneld via Steam",
+    "body": "Porthole werkt ook achter NAT en CGNAT. Je hebt geen openbaar IP-adres nodig en hoeft geen poorten op je router open te zetten.",
+    "steps": [
+      {
+        "title": "Maak een lobby aan",
+        "body": "Start je gameserver en deel de poort die hij gebruikt. Zoekt je game naar spelers op het lokale netwerk, zet dan het virtuele LAN aan in de lobby."
+      },
+      {
+        "title": "Nodig vrienden uit",
+        "body": "Vrienden komen erbij met een korte deelcode of via hun eigen Steam-vriendenlijst."
+      },
+      {
+        "title": "Speel samen",
+        "body": "Je vrienden accepteren de gedeelde poort en vullen in het spel het adres uit Porthole in. Voor een LAN-game verbinden jullie vanuit de lobby met het virtuele LAN. Je vrienden vinden je server dan in de LAN-lijst van het spel."
+      }
+    ],
+    "diagram": {
+      "hostTitle": "Jij (host)",
+      "hostGame": "Gameserver",
+      "guestTitle": "Vriend (gast)",
+      "guestGame": "Zijn game",
+      "network": "Steam-netwerk"
+    },
+    "alt": "Porthole verbindt een vriend via het Steam-netwerk met de gedeelde poort van de gameserver.",
+    "motion": "Diagram animeren"
+  },
+  "features": {
+    "heading": "Gemaakt om games echt te hosten",
+    "items": [
+      {
+        "title": "Poorten van je gameserver",
+        "body": "Deel de TCP- of UDP-poort van je gameserver. Je vrienden vullen in het spel het adres in dat Porthole op hun computer toont."
+      },
+      {
+        "title": "Virtueel LAN",
+        "body": "Heeft het spel een lijst met LAN-servers, zet dan de uitbreiding voor virtueel LAN aan. Vrienden op hetzelfde virtuele LAN kunnen je spel in die lijst vinden."
+      },
+      {
+        "title": "Automatische poortdetectie",
+        "body": "Richt Porthole op een draaiende game en het vindt de poorten waarop die luistert. Geen handmatig opzoekwerk nodig."
+      },
+      {
+        "title": "Meedoen via code of vriendenlijst",
+        "body": "Vrienden komen erbij met een korte deelcode of direct via je Steam-vriendenlijst."
+      },
+      {
+        "title": "Lobby-instellingen",
+        "body": "Je kunt je lobby beveiligen met een wachtwoord. De host kan spelers uit de lobby verwijderen of verbannen."
+      },
+      {
+        "title": "Native app en CLI",
+        "body": "Een strakke systeemvak-app voor Windows, macOS en Linux / SteamOS, plus een scriptbare opdrachtregel."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Je vragen, beantwoord",
+    "items": [
+      {
+        "q": "Hebben mijn vrienden ook Porthole nodig?",
+        "a": "Ja. Je vrienden installeren Porthole en sluiten zich aan bij je lobby."
+      },
+      {
+        "q": "Heb ik port forwarding of een publiek IP nodig?",
+        "a": "Porthole werkt ook achter NAT en CGNAT. Je hebt geen openbaar IP-adres nodig en hoeft geen poorten op je router open te zetten."
+      },
+      {
+        "q": "Kan ik er LAN-games mee spelen via internet?",
+        "a": "Heeft het spel een lijst met LAN-servers, zet dan de uitbreiding voor virtueel LAN aan. Vrienden op hetzelfde virtuele LAN kunnen je spel in die lijst vinden."
+      },
+      {
+        "q": "Kunnen de mensen met wie ik deel mijn netwerk of bestanden zien?",
+        "a": "Als je afzonderlijke poorten deelt, kunnen je vrienden de poorten gebruiken die ze accepteren. Op het virtuele LAN blokkeert de firewall standaard veelgebruikte diensten. Andere diensten die verbindingen via de virtuele netwerkinterface accepteren, kunnen voor medespelers bereikbaar zijn."
+      },
+      {
+        "q": "En de latency?",
+        "a": "Het verkeer loopt via het netwerk van Steam, rechtstreeks peer-to-peer of via de relay van Valve. De vertraging hangt af van de route tussen de spelers."
+      },
+      {
+        "q": "Is het echt gratis?",
+        "a": "Ja, het is helemaal gratis."
+      }
+    ]
+  },
+  "support": {
+    "body": "Je kunt gratis een spel hosten of met een vriend meespelen. Met deze pakketten geef je Porthole een ander uiterlijk en steun je de ontwikkeling.",
+    "upcoming": "Binnenkort",
+    "packs": {
+      "supporter": "Steun Porthole en geef je lobbyprofiel een gouden tintje. Kies een banner en een avatarkader, laat je naam sprankelen of laat op je Supporter-badge zien sinds wanneer je het pakket hebt.",
+      "halloween": "Vier Halloween in Porthole met vijf griezelige achtergronden, geïllustreerde badges en twee bewegende naamstijlen.",
+      "neon": "Neonbuizen, een zonsondergang in synthwavestijl en een potje pingpong op je banner in de Porthole-lobby. Laat je naam paars oplichten of flikkeren als een oude gloeilamp.",
+      "winter": "Geef je Porthole-lobby een winters tintje met noorderlicht, dwarrelende sneeuw en een slinger van gekleurde lampjes. Kies een kader voor je avatar en laat je naam fonkelen."
+    }
+  },
+  "security": {
+    "title": "Privacy en beveiliging",
+    "intro": "Als je afzonderlijke poorten deelt, kunnen je vrienden de poorten gebruiken die ze accepteren. Op het virtuele LAN blokkeert de firewall standaard veelgebruikte diensten. Andere diensten die verbindingen via de virtuele netwerkinterface accepteren, kunnen voor medespelers bereikbaar zijn.",
+    "sections": [
+      {
+        "heading": "Lobby-instellingen",
+        "body": "Je kunt je lobby beveiligen met een wachtwoord. De host kan spelers uit de lobby verwijderen of verbannen. Verlaat de lobby om de verbinding te verbreken."
+      },
+      {
+        "heading": "Je IP-adres",
+        "body": "Bij een directe verbinding kan de andere speler je IP-adres zien. Kies \"Relay afdwingen\" in de verbindingsinstellingen om het spelverkeer altijd via de relayservers van Steam te laten lopen."
+      },
+      {
+        "heading": "Diagnoserapporten",
+        "body": "Standaard vraagt Porthole toestemming voordat het een diagnoserapport verstuurt. Het rapport bevat het logboek van Porthole en gegevens over het geheugengebruik van de app. Steam-ID’s zijn afgeschermd. Alleen de ontwikkelaar ontvangt het rapport."
+      }
+    ],
+    "backHome": "Terug naar home"
+  },
+  "downloads": {
+    "version": "Versie",
+    "notes": "Wijzigingen",
+    "source": "Broncode",
+    "macHelp": "Openen op macOS",
+    "macSteps": "Sleep Porthole naar Apps en probeer het te openen. Sluit de melding als macOS de app niet kan verifiëren. Kies in Systeeminstellingen → Privacy en beveiliging bij Porthole voor ‘Open toch’ en bevestig.",
+    "compatibility": "Dit is de zelfstandige versie. Iedereen in je lobby heeft deze versie nodig. Met de Steam-versie kun je niet meedoen."
+  },
+  "footer": {
+    "links": {
+      "security": "Privacy en beveiliging",
+      "steam": "Steam-pagina",
+      "support": "Steun ons",
+      "github": "GitHub",
+      "discord": "Discord",
+      "studio": "SeStudio",
+      "download": "Downloaden"
+    },
+    "copyright": "© SeStudio"
+  },
+  "misc": {
+    "changeLanguage": "Taal wijzigen"
+  },
+  "demo": {
+    "heading": "Eén deelcode en je vriend doet mee",
+    "body": "Vrienden komen erbij met een korte deelcode of via hun eigen Steam-vriendenlijst.",
+    "caption": "Porthole host een gameserver terwijl een vriend meedoet via Steam.",
+    "scene": {
+      "player": "Speler",
+      "lines": [
+        "hoi",
+        "hey",
+        "kom erbij"
+      ],
+      "copy": "Toon de code en kopieer hem voor een vriend",
+      "paste": "Plak de code om mee te doen",
+      "done": "Klaar om te spelen",
+      "latency": "28 ms",
+      "status_hosting": "Hosten",
+      "action_lobby_config": "Lobby-instellingen",
+      "action_friends": "Vrienden",
+      "action_leave": "Verlaten",
+      "action_support": "Steun ons",
+      "members_title": "Leden",
+      "chat_title": "Chat",
+      "chat_input": "bericht",
+      "action_send": "Versturen",
+      "ports_sharing": "Delen",
+      "card_welcome": "Welkom bij Porthole",
+      "welcome_intro": "Speel samen via Steam. Kies er één om te beginnen.",
+      "home_recent_empty": "Je hebt nog nergens aan deelgenomen. Hosts waar je aan deelneemt verschijnen hier.",
+      "card_join": "Aan een lobby deelnemen",
+      "join_code": "Deelcode",
+      "action_join": "Deelnemen",
+      "join_tab_browser": "Lobbybrowser",
+      "discord_hosting": "Minecraft aan het hosten",
+      "approve": "Keur de poorten goed die je wilt gebruiken",
+      "connect": "Gebruik het lokale adres in je game",
+      "action_approve": "Goedkeuren",
+      "action_approve_all": "Alles goedkeuren",
+      "action_revoke": "Intrekken",
+      "action_remap": "Omleiden",
+      "action_broadcast_all": "Alles broadcasten",
+      "action_session_approvals": "Goedgekeurd (0)"
+    }
+  }
+}

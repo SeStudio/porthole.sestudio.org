@@ -1,0 +1,208 @@
+{
+  "nav": {
+    "how": "Näin se toimii",
+    "faq": "UKK",
+    "security": "Tietoturva",
+    "wishlist": "Hanki Steamista"
+  },
+  "meta": {
+    "homeTitle": "Pelaa lähiverkkopelejä kavereiden kanssa netissä | Porthole",
+    "homeDescription": "Pelaa lähiverkkopelejä internetissä tai jaa oma palvelimesi Steam-kavereille. Liity Steamin kautta tai aulakoodilla. Porttiohjausta tai julkista IP-osoitetta ei tarvita.",
+    "securityTitle": "Yksityisyys ja tietoturva - Porthole",
+    "securityDescription": "Kun jaat yksittäisiä portteja, kaverisi voivat käyttää hyväksymiään portteja. Virtuaalisessa lähiverkossa palomuuri estää yleisimmät palvelut oletusarvoisesti. Muut pelaajat voivat saada yhteyden muihin palveluihin, jotka kuuntelevat virtuaalista verkkoliitäntää.",
+    "ogAlt": "Porthole - paikallisten porttien jakaminen Steamin kautta"
+  },
+  "hero": {
+    "title": "Pelaa kavereiden kanssa",
+    "titleAccent": "lähiverkossa tai omalla palvelimella",
+    "sub": "Käynnistä pelipalvelin omalla koneellasi. Jos peli etsii palvelimia lähiverkosta, ota virtuaalinen lähiverkko käyttöön. Kaverit pääsevät Porthole-aulaasi Steamin kautta tai koodilla.",
+    "ctaPrimary": "Hanki Steamista",
+    "ctaSecondary": "Katso, miten se toimii",
+    "note": "Ilmainen · Windows · macOS · Linux / SteamOS (Steam Deck, Steam Frame)",
+    "badge": "Saatavilla Steamissa",
+    "points": [
+      "Ei porttiohjauksia",
+      "Ei julkista IP:tä"
+    ]
+  },
+  "how": {
+    "heading": "Pelisi liikenne tunneloituna Steamin läpi",
+    "body": "Porthole toimii myös NATin ja CGNATin takana. Et tarvitse julkista IP-osoitetta etkä porttiohjausta reitittimeen.",
+    "steps": [
+      {
+        "title": "Luo aula",
+        "body": "Käynnistä pelipalvelin ja jaa sen käyttämä portti. Jos peli etsii muita pelaajia lähiverkosta, ota sen sijaan virtuaalinen lähiverkko käyttöön aulassa."
+      },
+      {
+        "title": "Kutsu kaverit",
+        "body": "Kaverit liittyvät lyhyellä jakokoodilla tai omalta Steam-kaverilistaltaan."
+      },
+      {
+        "title": "Pelatkaa yhdessä",
+        "body": "Kaverit hyväksyvät jaetun portin ja syöttävät peliin Portholen näyttämän osoitteen. Lähiverkkopeliä varten liittykää kaikki aulasta virtuaaliseen lähiverkkoon. Kaverit löytävät palvelimesi pelin lähiverkkopalvelinten listalta."
+      }
+    ],
+    "diagram": {
+      "hostTitle": "Sinä (isäntä)",
+      "hostGame": "Pelipalvelin",
+      "guestTitle": "Kaveri (vieras)",
+      "guestGame": "Hänen pelinsä",
+      "network": "Steamin verkko"
+    },
+    "alt": "Porthole yhdistää kaverin jaettuun pelipalvelimen porttiin Steamin verkon kautta.",
+    "motion": "Animoi kaavio"
+  },
+  "features": {
+    "heading": "Tehty oikeaan pelien hostaamiseen",
+    "items": [
+      {
+        "title": "Pelipalvelimen portit",
+        "body": "Jaa pelipalvelimesi TCP- tai UDP-portti. Kaverit voivat liittyä peliin syöttämällä siihen osoitteen, jonka Porthole näyttää heidän koneellaan."
+      },
+      {
+        "title": "Virtuaalinen lähiverkko",
+        "body": "Jos pelissä on lähiverkon palvelinlista, ota virtuaalisen lähiverkon lisäosa käyttöön. Kaverit löytävät pelisi listalta liityttyään samaan virtuaaliverkkoon."
+      },
+      {
+        "title": "Automaattinen porttien tunnistus",
+        "body": "Osoita Porthole käynnissä olevaan peliin, niin se löytää portit, joita peli kuuntelee. Mitään ei tarvitse etsiä käsin."
+      },
+      {
+        "title": "Liity koodilla tai kaverilistalta",
+        "body": "Kaverit liittyvät lyhyellä jakokoodilla tai suoraan Steam-kaverilistaltasi."
+      },
+      {
+        "title": "Aulan asetukset",
+        "body": "Voit suojata aulan salasanalla. Isäntä voi poistaa pelaajia aulasta tai estää heidän pääsynsä."
+      },
+      {
+        "title": "Natiivisovellus ja CLI",
+        "body": "Siisti ilmaisinaluesovellus Windowsille, macOS:lle ja Linuxille / SteamOS:lle sekä skriptattava komentorivi."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Vastauksia kysymyksiin",
+    "items": [
+      {
+        "q": "Tarvitsevatko kaverini myös Portholen?",
+        "a": "Kyllä. Kaverisi asentavat Portholen ja liittyvät aulaasi."
+      },
+      {
+        "q": "Tarvitsenko porttiohjauksia tai julkista IP:tä?",
+        "a": "Porthole toimii myös NATin ja CGNATin takana. Et tarvitse julkista IP-osoitetta etkä porttiohjausta reitittimeen."
+      },
+      {
+        "q": "Voinko pelata lähiverkkopelejä netin yli sillä?",
+        "a": "Jos pelissä on lähiverkon palvelinlista, ota virtuaalisen lähiverkon lisäosa käyttöön. Kaverit löytävät pelisi listalta liityttyään samaan virtuaaliverkkoon."
+      },
+      {
+        "q": "Näkevätkö ne, joiden kanssa jaan, verkkoni tai tiedostoni?",
+        "a": "Kun jaat yksittäisiä portteja, kaverisi voivat käyttää hyväksymiään portteja. Virtuaalisessa lähiverkossa palomuuri estää yleisimmät palvelut oletusarvoisesti. Muut pelaajat voivat saada yhteyden muihin palveluihin, jotka kuuntelevat virtuaalista verkkoliitäntää."
+      },
+      {
+        "q": "Entä viive?",
+        "a": "Liikenne kulkee tunnelina Steamin verkon kautta, joko suoraan vertaisverkossa tai Valven välityksen kautta. Viive riippuu pelaajien välisestä verkkoreitistä."
+      },
+      {
+        "q": "Onko se todella ilmainen?",
+        "a": "Kyllä, täysin ilmainen."
+      }
+    ]
+  },
+  "support": {
+    "body": "Voit isännöidä peliä tai liittyä kaverin peliin ilmaiseksi. Näillä paketeilla voit muuttaa Portholen ulkoasua ja tukea sen kehitystä.",
+    "upcoming": "Tulossa",
+    "packs": {
+      "supporter": "Tue Portholea ja anna aulaprofiilillesi ripaus kultaa. Valitse banneri ja avatarin kehys, lisää nimeesi säihkettä tai näytä Supporter-merkissäsi, milloin sait paketin.",
+      "halloween": "Pue Porthole halloween-asuun viidellä aavemaisella taustalla, kuvitetuilla merkeillä ja kahdella animoidulla nimityylillä.",
+      "neon": "Neonputkia, synthwave-auringonlasku ja pingisottelu Porthole-aulasi bannerissa. Nimesi voi hohtaa violettina tai välkkyä vanhan hehkulampun tapaan.",
+      "winter": "Tuo talvi Portholen aulaan revontulilla, lumisateella ja väriä vaihtavilla jouluvaloilla. Valitse avatarillesi kehys ja anna nimesi tuikkia sen vieressä."
+    }
+  },
+  "security": {
+    "title": "Yksityisyys ja tietoturva",
+    "intro": "Kun jaat yksittäisiä portteja, kaverisi voivat käyttää hyväksymiään portteja. Virtuaalisessa lähiverkossa palomuuri estää yleisimmät palvelut oletusarvoisesti. Muut pelaajat voivat saada yhteyden muihin palveluihin, jotka kuuntelevat virtuaalista verkkoliitäntää.",
+    "sections": [
+      {
+        "heading": "Aulan asetukset",
+        "body": "Voit suojata aulan salasanalla. Isäntä voi poistaa pelaajia aulasta tai estää heidän pääsynsä. Katkaise yhteys poistumalla aulasta."
+      },
+      {
+        "heading": "IP-osoitteesi",
+        "body": "Suorassa yhteydessä toinen pelaaja näkee IP-osoitteesi. Jos haluat peliliikenteen kulkevan aina Steamin välityspalvelinten kautta, valitse yhteysasetuksista \"Pakota Steam-välitys\"."
+      },
+      {
+        "heading": "Vikaraportit",
+        "body": "Oletusarvoisesti Porthole pyytää luvan ennen vikaraportin lähettämistä. Raportti sisältää Portholen lokin ja tiedot sovelluksen muistinkäytöstä. Steam-tunnukset on peitetty. Raportti lähetetään vain kehittäjälle."
+      }
+    ],
+    "backHome": "Takaisin etusivulle"
+  },
+  "downloads": {
+    "version": "Versio",
+    "notes": "Muutosloki",
+    "source": "Lähdekoodi",
+    "macHelp": "Käynnistys macOS:ssä",
+    "macSteps": "Vedä Porthole Ohjelmat-kansioon ja kokeile avata se. Jos macOS ei voi vahvistaa ohjelmaa, sulje ilmoitus. Avaa Järjestelmäasetukset → Tietosuoja ja suojaus, valitse Portholen kohdalla Avaa silti ja vahvista.",
+    "compatibility": "Tämä on erillisversio. Kaikki samassa aulassa pelaavat tarvitsevat sen. Steam-versiolla ei voi liittyä mukaan."
+  },
+  "footer": {
+    "links": {
+      "security": "Yksityisyys ja tietoturva",
+      "steam": "Steam-sivu",
+      "support": "Tue meitä",
+      "github": "GitHub",
+      "discord": "Discord",
+      "studio": "SeStudio",
+      "download": "Lataa"
+    },
+    "copyright": "© SeStudio"
+  },
+  "misc": {
+    "changeLanguage": "Vaihda kieli"
+  },
+  "demo": {
+    "heading": "Yksi jakokoodi, ja kaveri on mukana",
+    "body": "Kaverit liittyvät lyhyellä jakokoodilla tai omalta Steam-kaverilistaltaan.",
+    "caption": "Porthole pyörittää peliserveriä samalla, kun kaveri liittyy Steamin kautta.",
+    "scene": {
+      "player": "Pelaaja",
+      "lines": [
+        "moi",
+        "hei",
+        "tule mukaan"
+      ],
+      "copy": "Näytä koodi ja kopioi se kaverille",
+      "paste": "Liity liittämällä koodi",
+      "done": "Peli voi alkaa",
+      "latency": "28 ms",
+      "status_hosting": "Isännöi",
+      "action_lobby_config": "Aulan asetukset",
+      "action_friends": "Kaverit",
+      "action_leave": "Poistu",
+      "action_support": "Tue meitä",
+      "members_title": "Jäsenet",
+      "chat_title": "Keskustelu",
+      "chat_input": "viesti",
+      "action_send": "Lähetä",
+      "ports_sharing": "Jaossa",
+      "card_welcome": "Tervetuloa Portholeen",
+      "welcome_intro": "Pelaa yhdessä Steamin kautta. Aloita valitsemalla jokin näistä.",
+      "home_recent_empty": "Et ole vielä liittynyt kenenkään luo. Isännät, joihin liityt, näkyvät tässä.",
+      "card_join": "Liity aulaan",
+      "join_code": "Jakokoodi",
+      "action_join": "Liity",
+      "join_tab_browser": "Aulaselain",
+      "discord_hosting": "Isännöi peliä Minecraft",
+      "approve": "Hyväksy haluamasi portit",
+      "connect": "Syötä paikallinen osoite peliin",
+      "action_approve": "Hyväksy",
+      "action_approve_all": "Hyväksy kaikki",
+      "action_revoke": "Peru",
+      "action_remap": "Vaihda portti",
+      "action_broadcast_all": "Kaikki lähiverkkoon",
+      "action_session_approvals": "Hyväksytyt (0)"
+    }
+  }
+}

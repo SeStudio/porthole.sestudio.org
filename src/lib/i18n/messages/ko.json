@@ -1,0 +1,208 @@
+{
+  "nav": {
+    "how": "작동 방식",
+    "faq": "자주 묻는 질문",
+    "security": "보안",
+    "wishlist": "Steam에서 받기"
+  },
+  "meta": {
+    "homeTitle": "친구와 인터넷으로 LAN 게임 즐기기 | Porthole",
+    "homeDescription": "인터넷으로 LAN 게임을 즐기거나 자신의 게임 서버를 Steam 친구와 공유하세요. Steam이나 로비 코드로 참가할 수 있습니다. 포트 포워딩이나 공인 IP는 필요 없습니다.",
+    "securityTitle": "개인정보 및 보안 - Porthole",
+    "securityDescription": "개별 포트를 공유하면 친구는 자신이 수락한 포트를 사용할 수 있습니다. 가상 LAN에서는 방화벽이 기본적으로 자주 쓰이는 서비스를 차단합니다. 그 밖에 가상 네트워크 인터페이스에서 연결을 받는 서비스는 다른 플레이어가 접근할 수 있습니다.",
+    "ogAlt": "Porthole - Steam으로 로컬 포트 공유"
+  },
+  "hero": {
+    "title": "LAN 게임도 자체 호스팅 게임도",
+    "titleAccent": "어디서든 친구와 함께",
+    "sub": "내 PC에서 게임 서버를 열어 보세요. 게임이 로컬 네트워크에서 서버를 찾는 방식이라면 가상 LAN을 켜세요. 친구는 Steam 친구 목록이나 초대 코드로 Porthole 로비에 들어올 수 있습니다.",
+    "ctaPrimary": "Steam에서 받기",
+    "ctaSecondary": "작동 방식 보기",
+    "note": "무료 · Windows · macOS · Linux / SteamOS (Steam Deck, Steam Frame)",
+    "badge": "Steam에서 이용 가능",
+    "points": [
+      "포트 포워딩 불필요",
+      "공인 IP 불필요"
+    ]
+  },
+  "how": {
+    "heading": "게임 트래픽을 Steam으로 터널링",
+    "body": "공인 IP 주소나 포트 포워딩 없이 NAT 또는 CGNAT 환경에서도 게임을 호스트할 수 있습니다.",
+    "steps": [
+      {
+        "title": "로비 만들기",
+        "body": "게임 서버를 시작하고 서버가 사용하는 포트를 공유하세요. 게임이 같은 네트워크에 있는 플레이어를 찾는 방식이라면 로비에서 가상 LAN을 켜세요."
+      },
+      {
+        "title": "친구 초대하기",
+        "body": "친구는 짧은 공유 코드나 자기 Steam 친구 목록에서 참가합니다."
+      },
+      {
+        "title": "함께 플레이",
+        "body": "친구는 공유 포트를 수락하고 Porthole에 표시된 주소를 게임에 입력하면 됩니다. LAN으로 플레이하려면 모두 로비에서 가상 LAN에 접속하세요. 그러면 친구가 게임의 LAN 서버 목록에서 내 서버를 찾을 수 있습니다."
+      }
+    ],
+    "diagram": {
+      "hostTitle": "나 (호스트)",
+      "hostGame": "게임 서버",
+      "guestTitle": "친구 (게스트)",
+      "guestGame": "친구의 게임",
+      "network": "Steam 네트워크"
+    },
+    "alt": "Porthole이 Steam 네트워크를 통해 친구를 게임 서버의 공유 포트에 연결합니다.",
+    "motion": "다이어그램 애니메이션"
+  },
+  "features": {
+    "heading": "제대로 된 게임 호스팅을 위해 만들었습니다",
+    "items": [
+      {
+        "title": "게임 서버 포트",
+        "body": "게임 서버가 사용하는 TCP 또는 UDP 포트를 공유하세요. 친구는 자신의 Porthole에 표시된 주소를 게임에 입력해 접속할 수 있습니다."
+      },
+      {
+        "title": "가상 LAN",
+        "body": "게임에 LAN 서버 목록이 있다면 가상 LAN 애드온을 켜세요. 같은 가상 LAN에 연결된 친구는 서버 목록에서 게임을 찾을 수 있습니다."
+      },
+      {
+        "title": "포트 자동 탐지",
+        "body": "실행 중인 게임을 Porthole에 연결하면 열려 있는 포트를 알아서 찾아냅니다. 직접 확인할 필요가 없습니다."
+      },
+      {
+        "title": "코드 또는 친구 목록으로 참가",
+        "body": "친구는 짧은 공유 코드나 Steam 친구 목록에서 바로 참가합니다."
+      },
+      {
+        "title": "로비 설정",
+        "body": "호스트는 로비에 비밀번호를 설정하고 플레이어를 내보내거나 차단할 수 있습니다."
+      },
+      {
+        "title": "네이티브 앱과 CLI",
+        "body": "Windows, macOS와 Linux / SteamOS용 깔끔한 트레이 앱에, 스크립트로 다룰 수 있는 명령줄까지 제공합니다."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "궁금한 점을 정리했습니다",
+    "items": [
+      {
+        "q": "친구도 Porthole이 필요한가요?",
+        "a": "네. 친구도 Porthole을 설치한 다음 내 로비에 참가해야 합니다."
+      },
+      {
+        "q": "포트 포워딩이나 공인 IP가 필요한가요?",
+        "a": "공인 IP 주소나 포트 포워딩 없이 NAT 또는 CGNAT 환경에서도 게임을 호스트할 수 있습니다."
+      },
+      {
+        "q": "이걸로 LAN 게임을 인터넷 너머에서 즐길 수 있나요?",
+        "a": "게임에 LAN 서버 목록이 있다면 가상 LAN 애드온을 켜세요. 같은 가상 LAN에 연결된 친구는 서버 목록에서 게임을 찾을 수 있습니다."
+      },
+      {
+        "q": "내가 공유한 상대가 내 네트워크나 파일을 볼 수 있나요?",
+        "a": "개별 포트를 공유하면 친구는 자신이 수락한 포트를 사용할 수 있습니다. 가상 LAN에서는 방화벽이 기본적으로 자주 쓰이는 서비스를 차단합니다. 그 밖에 가상 네트워크 인터페이스에서 연결을 받는 서비스는 다른 플레이어가 접근할 수 있습니다."
+      },
+      {
+        "q": "지연 시간은 어떤가요?",
+        "a": "트래픽은 Steam 네트워크로 전달되며, 직접 P2P로 연결하거나 Valve 릴레이를 거칩니다. 지연 시간은 플레이어 간의 연결 경로에 따라 달라집니다."
+      },
+      {
+        "q": "정말 무료인가요?",
+        "a": "네. 게임을 호스트하거나 친구의 게임에 참여하는 건 무료입니다. 유료 DLC는 Porthole의 외형만 바꿉니다."
+      }
+    ]
+  },
+  "support": {
+    "body": "게임을 열거나 참여하는 것은 무료입니다. 꾸미기 팩을 구매하면 Porthole의 모습을 바꾸고 개발을 후원할 수 있습니다.",
+    "upcoming": "출시 예정",
+    "packs": {
+      "supporter": "Porthole 개발을 후원하고 로비 프로필을 금빛으로 꾸며 보세요. 배너와 아바타 테두리를 고르고 이름에 반짝임을 더하거나, 팩을 받은 날짜가 적힌 supporter 배지를 달 수 있어요.",
+      "halloween": "으스스한 배경 5종, 그림 배지, 움직이는 이름 스타일 2종으로 Porthole을 핼러윈 분위기로 꾸며 보세요.",
+      "neon": "네온사인과 신스웨이브 노을로 Porthole 로비를 꾸며 보세요. 배너에서는 탁구공이 오가고, 내 이름은 보랏빛으로 빛나거나 오래된 전구처럼 깜빡입니다.",
+      "winter": "오로라와 함박눈, 색이 바뀌는 전구 장식으로 Porthole 로비에 겨울 분위기를 더하세요. 아바타에 테두리를 두르고 이름도 반짝이게 꾸밀 수 있습니다."
+    }
+  },
+  "security": {
+    "title": "개인정보 및 보안",
+    "intro": "개별 포트를 공유하면 친구는 자신이 수락한 포트를 사용할 수 있습니다. 가상 LAN에서는 방화벽이 기본적으로 자주 쓰이는 서비스를 차단합니다. 그 밖에 가상 네트워크 인터페이스에서 연결을 받는 서비스는 다른 플레이어가 접근할 수 있습니다.",
+    "sections": [
+      {
+        "heading": "로비 설정",
+        "body": "호스트는 로비에 비밀번호를 설정하고 플레이어를 내보내거나 차단할 수 있습니다. 로비를 나가면 연결이 끊깁니다."
+      },
+      {
+        "heading": "내 IP 주소",
+        "body": "직접 연결하면 상대방이 내 IP 주소를 볼 수 있습니다. 게임 트래픽이 Steam을 거치도록 하려면 연결 설정에서 \"항상 Steam 서버 경유\"를 선택하세요."
+      },
+      {
+        "heading": "진단 보고서",
+        "body": "기본 설정에서는 진단 보고서를 보내기 전에 Porthole이 동의를 구합니다. 보고서에는 Porthole의 로그와 메모리 수치가 들어 있으며, Steam ID는 가려집니다. 개발자에게만 전송됩니다."
+      }
+    ],
+    "backHome": "홈으로 돌아가기"
+  },
+  "downloads": {
+    "version": "버전",
+    "notes": "변경 내역",
+    "source": "소스 코드",
+    "macHelp": "macOS에서 실행하는 방법",
+    "macSteps": "Porthole을 응용 프로그램 폴더로 드래그한 다음 열어 보세요. macOS에서 앱을 확인할 수 없으면 경고를 닫으세요. 시스템 설정 → 개인정보 보호 및 보안에서 Porthole 옆의 ‘확인 없이 열기’를 클릭하고 승인하세요.",
+    "compatibility": "독립 실행형 버전입니다. 같은 로비에서 플레이하려면 모두 이 버전을 사용해야 합니다. Steam 버전으로는 참가할 수 없습니다."
+  },
+  "footer": {
+    "links": {
+      "security": "개인정보 및 보안",
+      "steam": "Steam 페이지",
+      "support": "후원하기",
+      "github": "GitHub",
+      "discord": "Discord",
+      "studio": "SeStudio",
+      "download": "다운로드"
+    },
+    "copyright": "© SeStudio"
+  },
+  "misc": {
+    "changeLanguage": "언어 변경"
+  },
+  "demo": {
+    "heading": "공유 코드 하나면 친구가 바로 참가",
+    "body": "친구는 짧은 공유 코드나 자기 Steam 친구 목록에서 참가합니다.",
+    "caption": "Porthole이 게임 서버를 호스팅하고, 친구가 Steam으로 참가하는 모습.",
+    "scene": {
+      "player": "플레이어",
+      "lines": [
+        "안녕",
+        "안녕",
+        "들어와"
+      ],
+      "copy": "코드를 표시하고 복사해 친구에게 보내세요",
+      "paste": "코드를 붙여넣어 참가하세요",
+      "done": "이제 게임을 시작하세요",
+      "latency": "28 ms",
+      "status_hosting": "호스팅 중",
+      "action_lobby_config": "로비 설정",
+      "action_friends": "친구",
+      "action_leave": "나가기",
+      "action_support": "후원하기",
+      "members_title": "참가자",
+      "chat_title": "채팅",
+      "chat_input": "메시지",
+      "action_send": "보내기",
+      "ports_sharing": "공유 중",
+      "card_welcome": "Porthole에 오신 것을 환영합니다",
+      "welcome_intro": "Steam으로 함께 플레이하세요. 시작할 항목을 선택하세요.",
+      "home_recent_empty": "아직 참가한 호스트가 없습니다. 참가한 호스트는 여기에 표시됩니다.",
+      "card_join": "로비 참가",
+      "join_code": "공유 코드",
+      "action_join": "참가",
+      "join_tab_browser": "로비 목록",
+      "discord_hosting": "Minecraft 호스팅 중",
+      "approve": "사용할 포트를 승인하세요",
+      "connect": "게임에 로컬 주소를 입력하세요",
+      "action_approve": "승인",
+      "action_approve_all": "모두 승인",
+      "action_revoke": "회수",
+      "action_remap": "포트 변경",
+      "action_broadcast_all": "모두 브로드캐스트",
+      "action_session_approvals": "승인됨 (0)"
+    }
+  }
+}

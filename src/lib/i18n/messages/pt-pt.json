@@ -1,0 +1,208 @@
+{
+  "nav": {
+    "how": "Como funciona",
+    "faq": "Perguntas frequentes",
+    "security": "Segurança",
+    "wishlist": "Obter na Steam"
+  },
+  "meta": {
+    "homeTitle": "Joga em LAN com os teus amigos pela Internet | Porthole",
+    "homeDescription": "Joga em LAN pela internet ou partilha o teu servidor com amigos do Steam. Entra através do Steam ou com o código da sala. Não precisas de redirecionar portas nem de ter um IP público.",
+    "securityTitle": "Privacidade e segurança - Porthole",
+    "securityDescription": "Se partilhares portas individuais, os teus amigos podem usar as que aceitarem. Na LAN virtual, a firewall bloqueia os serviços mais comuns por predefinição. Os outros jogadores poderão aceder a serviços que aceitem ligações na interface virtual.",
+    "ogAlt": "Porthole - partilha de portas locais através da Steam"
+  },
+  "hero": {
+    "title": "Joga jogos de LAN e alojados por ti com",
+    "titleAccent": "amigos onde quer que estejam",
+    "sub": "Abre um servidor de jogo no teu PC. Se o jogo procurar servidores na rede local, ativa a LAN virtual. Os teus amigos podem entrar na tua sala do Porthole através do Steam ou com um código.",
+    "ctaPrimary": "Obter na Steam",
+    "ctaSecondary": "Ver como funciona",
+    "note": "Gratuito · Windows · macOS · Linux / SteamOS (Steam Deck, Steam Frame)",
+    "badge": "Disponível na Steam",
+    "points": [
+      "Sem reencaminhamento de portas",
+      "Sem IP público"
+    ]
+  },
+  "how": {
+    "heading": "O tráfego do teu jogo, encaminhado pela Steam",
+    "body": "O Porthole também funciona em redes com NAT ou CGNAT. Não precisas de um IP público nem de abrir portas no router.",
+    "steps": [
+      {
+        "title": "Cria uma sala",
+        "body": "Inicia o teu servidor e partilha a porta que ele usa. Se o jogo procurar outros jogadores na rede local, ativa a LAN virtual na sala."
+      },
+      {
+        "title": "Convida amigos",
+        "body": "Os amigos entram com um código de partilha curto ou a partir da própria lista de amigos de Steam."
+      },
+      {
+        "title": "Joguem juntos",
+        "body": "Os teus amigos aceitam a porta partilhada e introduzem no jogo o endereço que o Porthole lhes indica. Para jogar em LAN, todos se ligam à LAN virtual a partir da sala. Os teus amigos encontram o teu servidor na lista de partidas locais do jogo."
+      }
+    ],
+    "diagram": {
+      "hostTitle": "Tu (anfitrião)",
+      "hostGame": "Servidor de jogo",
+      "guestTitle": "Amigo (convidado)",
+      "guestGame": "O jogo dele",
+      "network": "Rede da Steam"
+    },
+    "alt": "O Porthole liga um amigo à porta do servidor de jogo através da rede do Steam.",
+    "motion": "Animar o diagrama"
+  },
+  "features": {
+    "heading": "Feito para alojar jogos a sério",
+    "items": [
+      {
+        "title": "Portas do servidor",
+        "body": "Partilha a porta TCP ou UDP do teu servidor. Para se ligarem, os teus amigos introduzem no jogo o endereço que aparece no Porthole deles."
+      },
+      {
+        "title": "LAN virtual",
+        "body": "Se o jogo tiver uma lista de servidores LAN, ativa o extra de LAN virtual. Os amigos que entrarem na mesma LAN virtual podem encontrar a tua partida nessa lista."
+      },
+      {
+        "title": "Deteção automática de portas",
+        "body": "Aponta o Porthole para um jogo em execução e ele descobre as portas em que está à escuta. Não precisas de andar à procura."
+      },
+      {
+        "title": "Entra por código ou lista de amigos",
+        "body": "Os amigos entram com um código de partilha curto ou diretamente a partir da tua lista de amigos de Steam."
+      },
+      {
+        "title": "Definições da sala",
+        "body": "Podes proteger a sala com uma palavra-passe. O anfitrião pode expulsar ou banir jogadores da sala."
+      },
+      {
+        "title": "Aplicação nativa e CLI",
+        "body": "Uma aplicação limpa no tabuleiro do sistema para Windows, macOS e Linux / SteamOS, além de uma linha de comandos programável."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Perguntas, respondidas",
+    "items": [
+      {
+        "q": "Os meus amigos também precisam do Porthole?",
+        "a": "Sim. Os teus amigos instalam o Porthole e entram na tua sala."
+      },
+      {
+        "q": "Preciso de reencaminhamento de portas ou de um IP público?",
+        "a": "O Porthole também funciona em redes com NAT ou CGNAT. Não precisas de um IP público nem de abrir portas no router."
+      },
+      {
+        "q": "Posso jogar títulos de LAN pela internet com ele?",
+        "a": "Se o jogo tiver uma lista de servidores LAN, ativa o extra de LAN virtual. Os amigos que entrarem na mesma LAN virtual podem encontrar a tua partida nessa lista."
+      },
+      {
+        "q": "As pessoas com quem partilho conseguem ver a minha rede ou os meus ficheiros?",
+        "a": "Se partilhares portas individuais, os teus amigos podem usar as que aceitarem. Na LAN virtual, a firewall bloqueia os serviços mais comuns por predefinição. Os outros jogadores poderão aceder a serviços que aceitem ligações na interface virtual."
+      },
+      {
+        "q": "E a latência?",
+        "a": "O tráfego passa pela rede da Steam, diretamente ponto a ponto ou através do relay da Valve. A latência depende do percurso da ligação entre os jogadores."
+      },
+      {
+        "q": "É mesmo gratuito?",
+        "a": "Sim, é totalmente gratuito."
+      }
+    ]
+  },
+  "support": {
+    "body": "Criar partidas e participar nelas é gratuito. Com estes pacotes, podes personalizar o Porthole e apoiar o seu desenvolvimento.",
+    "upcoming": "Em breve",
+    "packs": {
+      "supporter": "Apoia o Porthole e dá um toque dourado ao teu perfil na sala. Escolhe um banner e uma moldura para o avatar, dá brilho ao teu nome ou mostra na insígnia Supporter desde quando tens o pack.",
+      "halloween": "Celebra o Halloween no Porthole com cinco fundos assombrados, insígnias ilustradas e dois estilos de nome animados.",
+      "neon": "Tubos de néon, um pôr do sol synthwave e uma partida de pingue-pongue no teu banner no lobby do Porthole. O teu nome pode brilhar em violeta ou piscar como uma lâmpada antiga.",
+      "winter": "Dá um toque de inverno à tua sala do Porthole com auroras boreais, flocos de neve e um fio de luzes que mudam de cor. Escolhe uma moldura para o teu avatar e faz brilhar o teu nome."
+    }
+  },
+  "security": {
+    "title": "Privacidade e segurança",
+    "intro": "Se partilhares portas individuais, os teus amigos podem usar as que aceitarem. Na LAN virtual, a firewall bloqueia os serviços mais comuns por predefinição. Os outros jogadores poderão aceder a serviços que aceitem ligações na interface virtual.",
+    "sections": [
+      {
+        "heading": "Definições da sala",
+        "body": "Podes proteger a sala com uma palavra-passe. O anfitrião pode expulsar ou banir jogadores da sala. Sai da sala para te desligares."
+      },
+      {
+        "heading": "O teu endereço IP",
+        "body": "Numa ligação direta, o outro jogador pode ver o teu endereço IP. Seleciona \"Forçar via Steam\" nas definições de ligação para que o tráfego do jogo passe sempre pelos servidores do Steam."
+      },
+      {
+        "heading": "Relatórios de diagnóstico",
+        "body": "Por predefinição, o Porthole pede autorização antes de enviar um relatório de diagnóstico. O relatório inclui o registo do Porthole e dados sobre a utilização de memória da aplicação. Os identificadores do Steam ficam ocultos. Só o programador recebe o relatório."
+      }
+    ],
+    "backHome": "Voltar ao início"
+  },
+  "downloads": {
+    "version": "Versão",
+    "notes": "Alterações",
+    "source": "Código-fonte",
+    "macHelp": "Como abrir no macOS",
+    "macSteps": "Arraste o Porthole para Aplicações e tente abri-lo. Se o macOS não conseguir verificá-lo, feche o aviso. Em Definições do Sistema → Privacidade e segurança, autorize a abertura do Porthole e confirme.",
+    "compatibility": "Esta é a versão autónoma. Todos os jogadores da sala têm de a usar. Não é possível entrar com a versão do Steam."
+  },
+  "footer": {
+    "links": {
+      "security": "Privacidade e segurança",
+      "steam": "Página da Steam",
+      "support": "Apoia-nos",
+      "github": "GitHub",
+      "discord": "Discord",
+      "studio": "SeStudio",
+      "download": "Transferir"
+    },
+    "copyright": "© SeStudio"
+  },
+  "misc": {
+    "changeLanguage": "Mudar de idioma"
+  },
+  "demo": {
+    "heading": "Um código de partilha e o teu amigo entra",
+    "body": "Os amigos entram com um código de partilha curto ou a partir da própria lista de amigos de Steam.",
+    "caption": "O Porthole a alojar um servidor de jogo enquanto um amigo entra através da Steam.",
+    "scene": {
+      "player": "Jogador",
+      "lines": [
+        "olá",
+        "boas",
+        "entra"
+      ],
+      "copy": "Mostra o código e copia-o para um amigo",
+      "paste": "Cola o código para entrar",
+      "done": "Está na hora de jogar",
+      "latency": "28 ms",
+      "status_hosting": "A alojar",
+      "action_lobby_config": "Definições da sala",
+      "action_friends": "Amigos",
+      "action_leave": "Sair",
+      "action_support": "Apoia-nos",
+      "members_title": "Membros",
+      "chat_title": "Chat",
+      "chat_input": "mensagem",
+      "action_send": "Enviar",
+      "ports_sharing": "A partilhar",
+      "card_welcome": "Bem-vindo ao Porthole",
+      "welcome_intro": "Joga com os teus amigos através da Steam. Escolhe uma opção para começar.",
+      "home_recent_empty": "Ainda não te juntaste a ninguém. Os anfitriões a que te juntares aparecem aqui.",
+      "card_join": "Entrar numa sala",
+      "join_code": "Código de partilha",
+      "action_join": "Entrar",
+      "join_tab_browser": "Navegador de salas",
+      "discord_hosting": "A alojar Minecraft",
+      "approve": "Aprova as portas que queres usar",
+      "connect": "Introduz o endereço local no jogo",
+      "action_approve": "Aprovar",
+      "action_approve_all": "Aprovar tudo",
+      "action_revoke": "Revogar",
+      "action_remap": "Remapear",
+      "action_broadcast_all": "Difundir tudo",
+      "action_session_approvals": "Aprovadas (0)"
+    }
+  }
+}

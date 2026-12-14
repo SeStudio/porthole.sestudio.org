@@ -1,0 +1,208 @@
+{
+  "nav": {
+    "how": "How it works",
+    "faq": "FAQ",
+    "security": "Security",
+    "wishlist": "Get it on Steam"
+  },
+  "meta": {
+    "homeTitle": "Porthole | Play LAN games online and share your game server",
+    "homeDescription": "Play LAN games over the internet or share your own game server with Steam friends. Join through Steam or with a lobby code. No port forwarding or public IP required.",
+    "securityTitle": "Privacy and security - Porthole",
+    "securityDescription": "When you share individual ports, friends can use the ports they accept. On the Virtual LAN, the firewall blocks common services by default. Other services listening on the virtual interface may be reachable by your peers.",
+    "ogAlt": "Porthole - local port sharing over Steam"
+  },
+  "hero": {
+    "title": "Play LAN and self-hosted games with",
+    "titleAccent": "friends anywhere",
+    "sub": "Host a game on your PC and invite friends through Steam or with a lobby code. For games with a LAN browser, Virtual LAN lets your friends find your server there.",
+    "ctaPrimary": "Get it on Steam",
+    "ctaSecondary": "See how it works",
+    "note": "Free · Windows · macOS · Linux / SteamOS (Steam Deck, Steam Frame)",
+    "badge": "Available on Steam",
+    "points": [
+      "No port forwarding",
+      "No public IP"
+    ]
+  },
+  "how": {
+    "heading": "Your game traffic, tunneled through Steam",
+    "body": "No port forwarding or public IP required. You can host even behind CGNAT.",
+    "steps": [
+      {
+        "title": "Create a lobby",
+        "body": "Start your game server and share its port. If your game finds other players on the LAN, turn on Virtual LAN in the lobby instead."
+      },
+      {
+        "title": "Invite friends",
+        "body": "Friends join with a short share code or from their Steam friends list."
+      },
+      {
+        "title": "Play together",
+        "body": "Friends accept the shared port and enter the address from Porthole in their game. For LAN play, everyone joins the virtual LAN from the lobby, then friends find your server in the game’s LAN list."
+      }
+    ],
+    "diagram": {
+      "hostTitle": "You (host)",
+      "hostGame": "Game server",
+      "guestTitle": "Friend (guest)",
+      "guestGame": "Their game",
+      "network": "Steam network"
+    },
+    "alt": "Porthole routes a shared game port between the host and a friend through Steam networking.",
+    "motion": "Animate diagram"
+  },
+  "features": {
+    "heading": "Built for real game hosting",
+    "items": [
+      {
+        "title": "Shared game ports",
+        "body": "Share the TCP or UDP port your server listens on. Friends use the address shown in their copy of Porthole to connect from the game."
+      },
+      {
+        "title": "Virtual LAN",
+        "body": "For games with a LAN browser, enable the Virtual LAN addon. Friends in the same virtual LAN can find your game in the server list."
+      },
+      {
+        "title": "Auto port detection",
+        "body": "Point Porthole at a running game and it finds the ports it is listening on. No manual lookup needed."
+      },
+      {
+        "title": "Join by code or friends list",
+        "body": "Friends join with a short share code or straight from your Steam friends list."
+      },
+      {
+        "title": "Lobby settings",
+        "body": "You can set a lobby password and kick or ban players at any time."
+      },
+      {
+        "title": "Native app and CLI",
+        "body": "A clean tray app for Windows, macOS and Linux / SteamOS, plus a scriptable command line."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Questions, answered",
+    "items": [
+      {
+        "q": "Do my friends need Porthole too?",
+        "a": "Yes. Each friend installs Porthole and joins your lobby."
+      },
+      {
+        "q": "Do I need port forwarding or a public IP?",
+        "a": "No port forwarding or public IP required. You can host even behind CGNAT."
+      },
+      {
+        "q": "Can I play LAN games over the internet with it?",
+        "a": "For games with a LAN browser, enable the Virtual LAN addon. Friends in the same virtual LAN can find your game in the server list."
+      },
+      {
+        "q": "Can the people I share with see my network or files?",
+        "a": "When you share individual ports, friends can use the ports they accept. On the Virtual LAN, the firewall blocks common services by default. Other services listening on the virtual interface may be reachable by your peers."
+      },
+      {
+        "q": "What about latency?",
+        "a": "Traffic tunnels over Steam's network, either directly peer-to-peer or through Valve's relay. Latency depends on the route between players."
+      },
+      {
+        "q": "Is it really free?",
+        "a": "Yes. Hosting and joining are free. The optional DLCs are cosmetic."
+      }
+    ]
+  },
+  "support": {
+    "body": "Hosting and joining games is free. These packs change how Porthole looks and help support its development.",
+    "upcoming": "Coming soon",
+    "packs": {
+      "supporter": "Support Porthole and give your lobby profile a gold finish. Choose a banner and avatar frame, add a little sparkle to your name, or wear a supporter badge with the date you got the pack.",
+      "halloween": "Give Porthole a Halloween look with five haunted backgrounds, illustrated badges and two animated name styles.",
+      "neon": "Light up your Porthole lobby with neon tubes, a synthwave sunset and an animated Ping Pong banner. Give your name a violet glow or the flicker of an old bulb.",
+      "winter": "Bring winter to your Porthole lobby with northern lights, falling snow and a string of lights that change colour in sequence. Dress up your avatar and let your name twinkle beside it."
+    }
+  },
+  "security": {
+    "title": "Privacy and security",
+    "intro": "When you share individual ports, friends can use the ports they accept. On the Virtual LAN, the firewall blocks common services by default. Other services listening on the virtual interface may be reachable by your peers.",
+    "sections": [
+      {
+        "heading": "Lobby settings",
+        "body": "You can set a lobby password and kick or ban players at any time. Leave the lobby to disconnect."
+      },
+      {
+        "heading": "Your IP address",
+        "body": "A direct connection lets the other player see your IP address. Choose \"Force relay\" in the connection settings to route the game traffic through Steam instead."
+      },
+      {
+        "heading": "Diagnostic reports",
+        "body": "By default, Porthole asks before sending the developer a diagnostic report. It includes the app log and memory usage, with Steam IDs masked."
+      }
+    ],
+    "backHome": "Back to home"
+  },
+  "downloads": {
+    "version": "Version",
+    "notes": "Changelog",
+    "source": "Source code",
+    "macHelp": "How to run on macOS",
+    "macSteps": "Drag Porthole into Applications and open it once. If macOS can’t verify it, dismiss the alert. In System Settings → Privacy & Security, click Open Anyway next to Porthole and confirm.",
+    "compatibility": "This is the standalone edition. Everyone in your lobby needs it. Players using the Steam edition can’t join."
+  },
+  "footer": {
+    "links": {
+      "security": "Privacy and security",
+      "steam": "Steam page",
+      "support": "Support us",
+      "github": "GitHub",
+      "discord": "Discord",
+      "studio": "SeStudio",
+      "download": "Download"
+    },
+    "copyright": "© SeStudio"
+  },
+  "misc": {
+    "changeLanguage": "Change language"
+  },
+  "demo": {
+    "heading": "One share code, and your friend is in",
+    "body": "Friends join with a short share code or from their Steam friends list.",
+    "caption": "Porthole hosting a game server while a friend joins over Steam.",
+    "scene": {
+      "player": "Player",
+      "lines": [
+        "hey",
+        "hey",
+        "hop in"
+      ],
+      "copy": "Show the code and copy it for a friend",
+      "paste": "Paste the code to join",
+      "done": "Time to play",
+      "latency": "28 ms",
+      "status_hosting": "Hosting",
+      "action_lobby_config": "Lobby settings",
+      "action_friends": "Friends",
+      "action_leave": "Leave",
+      "action_support": "Support us",
+      "members_title": "Members",
+      "chat_title": "Chat",
+      "chat_input": "message",
+      "action_send": "Send",
+      "ports_sharing": "Sharing",
+      "card_welcome": "Welcome to Porthole",
+      "welcome_intro": "Play together over Steam. Pick one to get started.",
+      "home_recent_empty": "You haven't joined anyone yet. Hosts you join show up here.",
+      "card_join": "Join a lobby",
+      "join_code": "Share code",
+      "action_join": "Join",
+      "join_tab_browser": "Lobby browser",
+      "discord_hosting": "Hosting Minecraft",
+      "approve": "Approve the ports you want to use",
+      "connect": "Use the local address in your game",
+      "action_approve": "Approve",
+      "action_approve_all": "Approve all",
+      "action_revoke": "Revoke",
+      "action_remap": "Remap",
+      "action_broadcast_all": "Broadcast all",
+      "action_session_approvals": "Approved (0)"
+    }
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "nav": {
+    "how": "Így működik",
+    "faq": "GYIK",
+    "security": "Biztonság",
+    "wishlist": "Beszerzés a Steamen"
+  },
+  "meta": {
+    "homeTitle": "Játsszatok együtt LAN-on az interneten keresztül | Porthole",
+    "homeDescription": "Játssz LAN-játékokat az interneten, vagy oszd meg saját játékszerveredet a Steam-barátokkal. Csatlakozz a Steamen keresztül vagy a váró kódjával. Nem kell porttovábbítás vagy nyilvános IP-cím.",
+    "securityTitle": "Adatvédelem és biztonság - Porthole",
+    "securityDescription": "Ha egyes portokat osztasz meg, a barátaid az elfogadott portokat használhatják. A virtuális LAN-on a tűzfal alapértelmezésben blokkolja a gyakori szolgáltatásokat. A virtuális csatolón kapcsolatokat fogadó többi szolgáltatást a játékostársaid is elérhetik.",
+    "ogAlt": "Porthole - helyi portok megosztása a Steamen át"
+  },
+  "hero": {
+    "title": "Játssz LAN-os és saját szerveres játékokkal",
+    "titleAccent": "a barátaiddal, bárhol is legyenek",
+    "sub": "Indíts játékszervert a saját gépeden. Ha a játék a helyi hálózaton keres szervereket, kapcsold be a virtuális LAN-t. Barátaid a Steamen keresztül vagy kóddal léphetnek be a Porthole-lobbidba.",
+    "ctaPrimary": "Beszerzés a Steamen",
+    "ctaSecondary": "Nézd meg, hogyan működik",
+    "note": "Ingyenes · Windows · macOS · Linux / SteamOS (Steam Deck, Steam Frame)",
+    "badge": "Elérhető a Steamen",
+    "points": [
+      "Nincs portnyitás",
+      "Nincs publikus IP"
+    ]
+  },
+  "how": {
+    "heading": "A játékforgalmad a Steamen át, alagútban",
+    "body": "NAT és CGNAT mögött is indíthatsz szervert. Ehhez nem kell nyilvános IP-cím vagy porttovábbítás.",
+    "steps": [
+      {
+        "title": "Hozz létre egy lobbit",
+        "body": "Indítsd el a játékszervert, és oszd meg a portját. Ha a játék a helyi hálózaton keresi a többi játékost, kapcsold be a virtuális LAN-t a lobbiban."
+      },
+      {
+        "title": "Hívd meg a haverjaidat",
+        "body": "A barátaid egy rövid megosztókóddal vagy a saját Steam-barátlistájukról csatlakoznak."
+      },
+      {
+        "title": "Játsszatok együtt",
+        "body": "A barátaid elfogadják a megosztott portot, és a játékban beírják a Porthole által mutatott címet. LAN-játékhoz mindannyian csatlakozzatok a virtuális LAN-hoz a lobbiból. A barátaid ezután megtalálják a szerveredet a játék helyi szerverlistájában."
+      }
+    ],
+    "diagram": {
+      "hostTitle": "Te (házigazda)",
+      "hostGame": "Játékszerver",
+      "guestTitle": "Barát (vendég)",
+      "guestGame": "A barát játéka",
+      "network": "Steam hálózata"
+    },
+    "alt": "A Porthole a Steam hálózatán keresztül kapcsolja a barátodat a játékszerver megosztott portjához.",
+    "motion": "Ábra animálása"
+  },
+  "features": {
+    "heading": "Igazi játékszerverekhez tervezve",
+    "items": [
+      {
+        "title": "A játékszerver portjai",
+        "body": "Oszd meg a játékszerver TCP- vagy UDP-portját. A barátaid úgy csatlakozhatnak, hogy a saját Porthole ablakukban látható címet beírják a játékba."
+      },
+      {
+        "title": "Virtuális LAN",
+        "body": "Ha a játékban van LAN-szerverlista, kapcsold be a virtuális LAN-bővítményt. Az ugyanarra a virtuális LAN-ra csatlakozó barátaid megtalálják a játékodat a listában."
+      },
+      {
+        "title": "Automatikus portfelismerés",
+        "body": "Ráállítod a Porthole-t egy futó játékra, és magától megtalálja, mely portokon figyel. Semmit sem kell kézzel keresgélni."
+      },
+      {
+        "title": "Csatlakozás kóddal vagy barátlistáról",
+        "body": "A haverjaid egy rövid megosztókóddal vagy egyenesen a Steam-barátlistádról lépnek be."
+      },
+      {
+        "title": "Lobbibeállítások",
+        "body": "A lobbit jelszóval védheted. Házigazdaként eltávolíthatsz vagy kitilthatsz játékosokat."
+      },
+      {
+        "title": "Natív alkalmazás és CLI",
+        "body": "Letisztult tálcaalkalmazás Windowsra, macOS-re és Linuxra / SteamOS-re, plusz egy szkriptelhető parancssor."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Kérdések, megválaszolva",
+    "items": [
+      {
+        "q": "A barátaimnak is kell a Porthole?",
+        "a": "Igen. A barátaid telepítik a Porthole-t, majd csatlakoznak a lobbidhoz."
+      },
+      {
+        "q": "Kell hozzá portnyitás vagy publikus IP?",
+        "a": "NAT és CGNAT mögött is indíthatsz szervert. Ehhez nem kell nyilvános IP-cím vagy porttovábbítás."
+      },
+      {
+        "q": "Játszhatok vele LAN-os játékokkal az interneten át?",
+        "a": "Ha a játékban van LAN-szerverlista, kapcsold be a virtuális LAN-bővítményt. Az ugyanarra a virtuális LAN-ra csatlakozó barátaid megtalálják a játékodat a listában."
+      },
+      {
+        "q": "Akikkel megosztom, láthatják a hálózatomat vagy a fájljaimat?",
+        "a": "Ha egyes portokat osztasz meg, a barátaid az elfogadott portokat használhatják. A virtuális LAN-on a tűzfal alapértelmezésben blokkolja a gyakori szolgáltatásokat. A virtuális csatolón kapcsolatokat fogadó többi szolgáltatást a játékostársaid is elérhetik."
+      },
+      {
+        "q": "Mi a helyzet a késleltetéssel?",
+        "a": "A forgalom a Steam hálózatán halad át, akár közvetlenül, peer-to-peer kapcsolaton, akár a Valve relay-hálózatán keresztül. A késleltetés a játékosok közötti hálózati útvonaltól függ."
+      },
+      {
+        "q": "Tényleg ingyenes?",
+        "a": "Igen. A játék indítása és a csatlakozás ingyenes. A fizetős csomagokkal a Porthole megjelenését szabhatod személyre."
+      }
+    ]
+  },
+  "support": {
+    "body": "A játék indítása és a csatlakozás ingyenes. A csomagokkal személyre szabhatod a Porthole megjelenését, és támogathatod a fejlesztést.",
+    "upcoming": "Hamarosan",
+    "packs": {
+      "supporter": "Támogasd a Porthole fejlesztését, és öltöztesd aranyba a profilodat a lobbiban. Válassz bannert és avatárkeretet, adj csillogást a nevednek, vagy mutasd meg a Supporter jelvényeden, mióta van meg a csomag.",
+      "halloween": "Öltöztesd halloweenre a Porthole-t öt kísérteties háttérrel, rajzolt jelvényekkel és két animált névstílussal.",
+      "neon": "Neoncsövek, synthwave naplemente és egy pingpongmeccs a Porthole-ban beállított bannereden. A neved ibolyaszínben ragyoghat vagy régi izzóként pislákolhat.",
+      "winter": "Varázsolj telet a Porthole-lobbidba sarki fénnyel, hóeséssel és színváltó fényfüzérrel. Válassz keretet az avatarodhoz, és adj csillogást a nevednek."
+    }
+  },
+  "security": {
+    "title": "Adatvédelem és biztonság",
+    "intro": "Ha egyes portokat osztasz meg, a barátaid az elfogadott portokat használhatják. A virtuális LAN-on a tűzfal alapértelmezésben blokkolja a gyakori szolgáltatásokat. A virtuális csatolón kapcsolatokat fogadó többi szolgáltatást a játékostársaid is elérhetik.",
+    "sections": [
+      {
+        "heading": "Lobbibeállítások",
+        "body": "A lobbit jelszóval védheted. Házigazdaként eltávolíthatsz vagy kitilthatsz játékosokat. A kapcsolat bontásához lépj ki a lobbiból."
+      },
+      {
+        "heading": "Az IP-címed",
+        "body": "Közvetlen kapcsolatnál a másik játékos látja az IP-címedet. Ha a játék forgalmát a Steam szerverein át szeretnéd továbbítani, válaszd a kapcsolati beállításoknál a \"Mindig a Steam szerverein át\" lehetőséget."
+      },
+      {
+        "heading": "Diagnosztikai jelentések",
+        "body": "Alapértelmezés szerint a Porthole engedélyt kér a diagnosztikai jelentés elküldése előtt. A jelentés a Porthole naplóját és memóriaadatait tartalmazza, kitakart Steam-azonosítókkal. Csak a fejlesztőhöz jut el."
+      }
+    ],
+    "backHome": "Vissza a főoldalra"
+  },
+  "downloads": {
+    "version": "Verzió",
+    "notes": "Változások",
+    "source": "Forráskód",
+    "macHelp": "Indítás macOS-en",
+    "macSteps": "Húzd a Porthole-t az Alkalmazások mappába, majd próbáld megnyitni. Ha a macOS nem tudja ellenőrizni, zárd be a figyelmeztetést. A Rendszerbeállítások → Adatvédelem és biztonság alatt engedélyezd a Porthole megnyitását, majd erősítsd meg.",
+    "compatibility": "Ez az önálló verzió. A szobában minden játékosnak ezt kell használnia. A Steam-verzióból nem lehet csatlakozni."
+  },
+  "footer": {
+    "links": {
+      "security": "Adatvédelem és biztonság",
+      "steam": "Steam-oldal",
+      "support": "Támogass minket",
+      "github": "GitHub",
+      "discord": "Discord",
+      "studio": "SeStudio",
+      "download": "Letöltés"
+    },
+    "copyright": "© SeStudio"
+  },
+  "misc": {
+    "changeLanguage": "Nyelv váltása"
+  },
+  "demo": {
+    "heading": "Egy megosztókód, és a haverod már bent is van",
+    "body": "A barátaid egy rövid megosztókóddal vagy a saját Steam-barátlistájukról csatlakoznak.",
+    "caption": "A Porthole egy játékszervert üzemeltet, miközben egy barát a Steamen át csatlakozik.",
+    "scene": {
+      "player": "Játékos",
+      "lines": [
+        "szia",
+        "helló",
+        "gyere"
+      ],
+      "copy": "Jelenítsd meg a kódot, és másold ki egy barátodnak",
+      "paste": "Illeszd be a kódot a csatlakozáshoz",
+      "done": "Indulhat a játék",
+      "latency": "28 ms",
+      "status_hosting": "Megosztás",
+      "action_lobby_config": "Lobbibeállítások",
+      "action_friends": "Barátok",
+      "action_leave": "Kilépés",
+      "action_support": "Támogass minket",
+      "members_title": "Tagok",
+      "chat_title": "Csevegés",
+      "chat_input": "üzenet",
+      "action_send": "Küldés",
+      "ports_sharing": "Megosztva",
+      "card_welcome": "Üdv a Porthole-ban",
+      "welcome_intro": "Játsszatok együtt a Steamen keresztül. Válassz egyet a kezdéshez.",
+      "home_recent_empty": "Még senkihez sem csatlakoztál. Akikhez csatlakozol, itt jelennek meg.",
+      "card_join": "Csatlakozás lobbihoz",
+      "join_code": "Megosztási kód",
+      "action_join": "Csatlakozás",
+      "join_tab_browser": "Lobbiböngésző",
+      "discord_hosting": "Megosztás: Minecraft",
+      "approve": "Engedélyezd a használni kívánt portokat",
+      "connect": "Írd be a játékban a helyi címet",
+      "action_approve": "Engedélyezés",
+      "action_approve_all": "Összes engedélyezése",
+      "action_revoke": "Visszavonás",
+      "action_remap": "Átállítás",
+      "action_broadcast_all": "Összes szórása",
+      "action_session_approvals": "Engedélyezett (0)"
+    }
+  }
+}

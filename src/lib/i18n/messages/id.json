@@ -1,0 +1,208 @@
+{
+  "nav": {
+    "how": "Cara kerja",
+    "faq": "FAQ",
+    "security": "Keamanan",
+    "wishlist": "Dapatkan di Steam"
+  },
+  "meta": {
+    "homeTitle": "Main gim LAN bareng teman lewat internet | Porthole",
+    "homeDescription": "Main game LAN lewat internet atau bagikan server sendiri ke teman Steam. Gabung lewat Steam atau dengan kode lobi. Tidak perlu port forwarding atau IP publik.",
+    "securityTitle": "Privasi dan keamanan - Porthole",
+    "securityDescription": "Kalau kamu membagikan port satu per satu, temanmu bisa memakai port yang mereka terima. Di LAN virtual, firewall memblokir layanan umum secara default. Pemain lain mungkin dapat mengakses layanan lain yang menerima koneksi melalui antarmuka jaringan virtual.",
+    "ogAlt": "Porthole - berbagi port lokal lewat Steam"
+  },
+  "hero": {
+    "title": "Main game LAN dan yang kamu host sendiri bareng",
+    "titleAccent": "teman di mana saja",
+    "sub": "Jalankan server gim di PC sendiri. Kalau gim mencari server di jaringan lokal, aktifkan LAN virtual. Teman bisa masuk ke lobi Porthole lewat Steam atau dengan kode.",
+    "ctaPrimary": "Dapatkan di Steam",
+    "ctaSecondary": "Lihat cara kerjanya",
+    "note": "Gratis · Windows · macOS · Linux / SteamOS (Steam Deck, Steam Frame)",
+    "badge": "Tersedia di Steam",
+    "points": [
+      "Tanpa port forwarding",
+      "Tanpa IP publik"
+    ]
+  },
+  "how": {
+    "heading": "Lalu lintas game-mu, dialirkan lewat Steam",
+    "body": "Kamu bisa menjalankan server di balik NAT atau CGNAT tanpa IP publik dan tanpa mengatur port forwarding di router.",
+    "steps": [
+      {
+        "title": "Buat lobi",
+        "body": "Jalankan server game dan bagikan port yang dipakainya. Kalau game mencari pemain lain di jaringan lokal, aktifkan LAN virtual di lobi."
+      },
+      {
+        "title": "Undang teman",
+        "body": "Teman bergabung pakai share code singkat atau lewat daftar teman Steam mereka sendiri."
+      },
+      {
+        "title": "Main bareng",
+        "body": "Temanmu menerima port yang dibagikan lalu memasukkan alamat dari Porthole di dalam game. Untuk bermain lewat LAN, kalian semua masuk ke LAN virtual dari lobi. Temanmu bisa menemukan servermu di daftar server LAN dalam game."
+      }
+    ],
+    "diagram": {
+      "hostTitle": "Kamu (host)",
+      "hostGame": "Server game",
+      "guestTitle": "Teman (tamu)",
+      "guestGame": "Game mereka",
+      "network": "Jaringan Steam"
+    },
+    "alt": "Porthole menghubungkan teman ke port server gim yang dibagikan melalui jaringan Steam.",
+    "motion": "Animasikan diagram"
+  },
+  "features": {
+    "heading": "Dibuat untuk hosting game beneran",
+    "items": [
+      {
+        "title": "Port server gim",
+        "body": "Bagikan port TCP atau UDP yang dipakai server gim. Teman bisa terhubung dengan memasukkan alamat yang tertera di Porthole mereka ke dalam gim."
+      },
+      {
+        "title": "LAN virtual",
+        "body": "Jika gim menyediakan daftar server LAN, aktifkan addon LAN virtual. Teman yang terhubung ke LAN virtual yang sama bisa menemukan gim kamu dalam daftar itu."
+      },
+      {
+        "title": "Deteksi port otomatis",
+        "body": "Arahkan Porthole ke game yang sedang jalan dan ia langsung menemukan port yang sedang dipakainya. Tanpa perlu cari-cari manual."
+      },
+      {
+        "title": "Gabung lewat kode atau daftar teman",
+        "body": "Teman bergabung pakai share code singkat atau langsung dari daftar teman Steam-mu."
+      },
+      {
+        "title": "Pengaturan lobi",
+        "body": "Host bisa mengatur kata sandi lobi, mengeluarkan pemain, atau memblokir mereka."
+      },
+      {
+        "title": "Aplikasi native dan CLI",
+        "body": "Aplikasi tray yang rapi untuk Windows, macOS dan Linux / SteamOS, plus baris perintah yang bisa diotomasi lewat skrip."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Pertanyaan, terjawab",
+    "items": [
+      {
+        "q": "Apakah teman saya juga perlu Porthole?",
+        "a": "Ya. Temanmu perlu memasang Porthole dan bergabung ke lobimu."
+      },
+      {
+        "q": "Apakah saya perlu port forwarding atau IP publik?",
+        "a": "Kamu bisa menjalankan server di balik NAT atau CGNAT tanpa IP publik dan tanpa mengatur port forwarding di router."
+      },
+      {
+        "q": "Bisakah saya main game LAN lewat internet dengannya?",
+        "a": "Jika gim menyediakan daftar server LAN, aktifkan addon LAN virtual. Teman yang terhubung ke LAN virtual yang sama bisa menemukan gim kamu dalam daftar itu."
+      },
+      {
+        "q": "Bisakah orang yang saya beri akses melihat jaringan atau file saya?",
+        "a": "Kalau kamu membagikan port satu per satu, temanmu bisa memakai port yang mereka terima. Di LAN virtual, firewall memblokir layanan umum secara default. Pemain lain mungkin dapat mengakses layanan lain yang menerima koneksi melalui antarmuka jaringan virtual."
+      },
+      {
+        "q": "Bagaimana soal latensi?",
+        "a": "Lalu lintas dialirkan lewat jaringan Steam, baik langsung peer-to-peer maupun lewat relay Valve. Latensi bergantung pada rute koneksi antar pemain."
+      },
+      {
+        "q": "Apakah benar-benar gratis?",
+        "a": "Ya. Kamu bisa membuat lobi atau bergabung dengan teman secara gratis. DLC opsional hanya mengubah tampilan Porthole."
+      }
+    ]
+  },
+  "support": {
+    "body": "Membuat dan bergabung ke sesi permainan itu gratis. Dengan paket ini, kamu bisa mengubah tampilan Porthole sekaligus mendukung pengembangannya.",
+    "upcoming": "Segera hadir",
+    "packs": {
+      "supporter": "Dukung pengembangan Porthole dan beri sentuhan emas pada profil lobimu. Padukan banner dengan bingkai avatar, buat namamu berkilau, atau kenakan badge supporter yang menampilkan sejak kapan kamu memiliki paket ini.",
+      "halloween": "Sambut Halloween di Porthole dengan lima latar seram, badge bergambar, dan dua gaya nama beranimasi.",
+      "neon": "Hiasi lobi Porthole dengan tabung neon, senja bergaya synthwave, dan pertandingan pingpong di banner lobimu. Namamu bisa berpendar ungu atau berkedip seperti bohlam tua.",
+      "winter": "Hadirkan suasana musim dingin di lobi Porthole dengan aurora, salju, dan untaian lampu warna-warni. Hiasi avatarmu dengan bingkai dan buat namamu berkilau di sebelahnya."
+    }
+  },
+  "security": {
+    "title": "Privasi dan keamanan",
+    "intro": "Kalau kamu membagikan port satu per satu, temanmu bisa memakai port yang mereka terima. Di LAN virtual, firewall memblokir layanan umum secara default. Pemain lain mungkin dapat mengakses layanan lain yang menerima koneksi melalui antarmuka jaringan virtual.",
+    "sections": [
+      {
+        "heading": "Pengaturan lobi",
+        "body": "Host bisa mengatur kata sandi lobi, mengeluarkan pemain, atau memblokir mereka. Keluar dari lobi untuk memutuskan koneksi."
+      },
+      {
+        "heading": "Alamat IP kamu",
+        "body": "Saat terhubung langsung, pemain lain bisa melihat alamat IP kamu. Pilih \"Paksa lewat server Steam\" di pengaturan koneksi agar lalu lintas gim lewat Steam."
+      },
+      {
+        "heading": "Laporan diagnostik",
+        "body": "Secara bawaan, Porthole meminta izin sebelum mengirim laporan diagnostik. Laporan ini berisi log Porthole dan angka pemakaian memorinya, dengan Steam id disamarkan. Laporan hanya dikirim ke pengembang."
+      }
+    ],
+    "backHome": "Kembali ke beranda"
+  },
+  "downloads": {
+    "version": "Versi",
+    "notes": "Riwayat perubahan",
+    "source": "Kode sumber",
+    "macHelp": "Cara membuka di macOS",
+    "macSteps": "Seret Porthole ke Aplikasi dan coba buka. Jika macOS tidak dapat memverifikasinya, tutup peringatan. Di Pengaturan Sistem → Privasi & Keamanan, pilih Buka Saja di samping Porthole lalu konfirmasi.",
+    "compatibility": "Ini versi mandiri. Semua pemain di lobi harus memakai versi ini. Pemain yang memakai versi Steam tidak bisa bergabung."
+  },
+  "footer": {
+    "links": {
+      "security": "Privasi dan keamanan",
+      "steam": "Halaman Steam",
+      "support": "Dukung kami",
+      "github": "GitHub",
+      "discord": "Discord",
+      "studio": "SeStudio",
+      "download": "Unduh"
+    },
+    "copyright": "© SeStudio"
+  },
+  "misc": {
+    "changeLanguage": "Ganti bahasa"
+  },
+  "demo": {
+    "heading": "Satu share code, dan temanmu langsung masuk",
+    "body": "Teman bergabung pakai share code singkat atau lewat daftar teman Steam mereka sendiri.",
+    "caption": "Porthole meng-host server game sementara seorang teman bergabung lewat Steam.",
+    "scene": {
+      "player": "Pemain",
+      "lines": [
+        "hai",
+        "halo",
+        "ayo masuk"
+      ],
+      "copy": "Tampilkan kode dan salin untuk temanmu",
+      "paste": "Tempel kode untuk bergabung",
+      "done": "Saatnya bermain",
+      "latency": "28 ms",
+      "status_hosting": "Menjadi host",
+      "action_lobby_config": "Pengaturan lobi",
+      "action_friends": "Teman",
+      "action_leave": "Keluar",
+      "action_support": "Dukung kami",
+      "members_title": "Anggota",
+      "chat_title": "Obrolan",
+      "chat_input": "pesan",
+      "action_send": "Kirim",
+      "ports_sharing": "Dibagikan",
+      "card_welcome": "Selamat datang di Porthole",
+      "welcome_intro": "Main bareng lewat Steam. Pilih salah satu untuk memulai.",
+      "home_recent_empty": "Kamu belum pernah bergabung ke siapa pun. Host yang kamu ikuti akan muncul di sini.",
+      "card_join": "Gabung lobi",
+      "join_code": "Kode gabung",
+      "action_join": "Gabung",
+      "join_tab_browser": "Daftar lobi",
+      "discord_hosting": "Menjadi host Minecraft",
+      "approve": "Setujui port yang ingin kamu gunakan",
+      "connect": "Masukkan alamat lokal di game",
+      "action_approve": "Izinkan",
+      "action_approve_all": "Izinkan semua",
+      "action_revoke": "Cabut",
+      "action_remap": "Ganti port",
+      "action_broadcast_all": "Broadcast semua",
+      "action_session_approvals": "Diizinkan (0)"
+    }
+  }
+}

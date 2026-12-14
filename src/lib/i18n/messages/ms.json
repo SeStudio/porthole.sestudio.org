@@ -1,0 +1,208 @@
+{
+  "nav": {
+    "how": "Cara ia berfungsi",
+    "faq": "Soalan Lazim",
+    "security": "Keselamatan",
+    "wishlist": "Dapatkan di Steam"
+  },
+  "meta": {
+    "homeTitle": "Main permainan LAN bersama rakan melalui internet | Porthole",
+    "homeDescription": "Main permainan LAN melalui internet atau kongsi pelayan sendiri dengan rakan Steam. Sertai melalui Steam atau dengan kod lobi. Tak perlu pemajuan port atau IP awam.",
+    "securityTitle": "Privasi dan keselamatan - Porthole",
+    "securityDescription": "Apabila anda berkongsi port tertentu, rakan anda boleh menggunakan port yang mereka terima. Dalam LAN maya, tembok api menyekat perkhidmatan lazim secara lalai. Pemain lain mungkin boleh mencapai perkhidmatan lain yang menerima sambungan melalui antara muka rangkaian maya.",
+    "ogAlt": "Porthole - perkongsian port setempat menerusi Steam"
+  },
+  "hero": {
+    "title": "Main game LAN dan game hos sendiri bersama",
+    "titleAccent": "kawan di mana-mana",
+    "sub": "Jalankan pelayan permainan pada PC sendiri. Jika permainan mencari pelayan pada rangkaian setempat, hidupkan LAN maya. Rakan boleh menyertai lobi Porthole anda melalui Steam atau dengan kod.",
+    "ctaPrimary": "Dapatkan di Steam",
+    "ctaSecondary": "Lihat cara ia berfungsi",
+    "note": "Percuma · Windows · macOS · Linux / SteamOS (Steam Deck, Steam Frame)",
+    "badge": "Tersedia di Steam",
+    "points": [
+      "Tanpa port forwarding",
+      "Tanpa IP awam"
+    ]
+  },
+  "how": {
+    "heading": "Trafik game anda, disalurkan menerusi Steam",
+    "body": "Anda boleh menjadi hos di sebalik NAT atau CGNAT tanpa alamat IP awam dan tanpa menetapkan pemajuan port pada penghala.",
+    "steps": [
+      {
+        "title": "Buka lobi",
+        "body": "Mulakan pelayan permainan dan kongsi port yang digunakannya. Jika permainan mencari pemain lain pada rangkaian setempat, aktifkan LAN maya dalam lobi."
+      },
+      {
+        "title": "Jemput kawan",
+        "body": "Kawan join guna kod kongsi ringkas atau terus daripada senarai kawan Steam mereka sendiri."
+      },
+      {
+        "title": "Main bersama",
+        "body": "Rakan anda menerima port yang dikongsi dan memasukkan alamat yang dipaparkan oleh Porthole dalam permainan. Untuk bermain melalui LAN, semua pemain menyertai LAN maya dari lobi. Rakan anda kemudian boleh mencari pelayan anda dalam senarai pelayan LAN permainan."
+      }
+    ],
+    "diagram": {
+      "hostTitle": "Anda (hos)",
+      "hostGame": "Server game",
+      "guestTitle": "Kawan (tetamu)",
+      "guestGame": "Game mereka",
+      "network": "Rangkaian Steam"
+    },
+    "alt": "Porthole menghubungkan rakan ke port pelayan permainan yang dikongsi melalui rangkaian Steam.",
+    "motion": "Animasikan rajah"
+  },
+  "features": {
+    "heading": "Dibina untuk menghos game sebenar",
+    "items": [
+      {
+        "title": "Port pelayan permainan",
+        "body": "Kongsi port TCP atau UDP yang digunakan oleh pelayan permainan. Untuk menyambung, rakan memasukkan alamat yang tertera dalam Porthole mereka ke dalam permainan."
+      },
+      {
+        "title": "LAN maya",
+        "body": "Jika permainan memaparkan senarai pelayan LAN, aktifkan tambahan LAN maya. Rakan dalam LAN maya yang sama boleh mencari permainan anda dalam senarai itu."
+      },
+      {
+        "title": "Kesan port automatik",
+        "body": "Halakan Porthole ke game yang sedang berjalan dan ia akan mengesan port yang sedang digunakan game itu. Tak perlu cari sendiri."
+      },
+      {
+        "title": "Join guna kod atau senarai kawan",
+        "body": "Kawan join guna kod kongsi ringkas atau terus daripada senarai kawan Steam anda."
+      },
+      {
+        "title": "Tetapan lobi",
+        "body": "Hos boleh menetapkan kata laluan lobi, mengeluarkan pemain atau menyekat mereka daripada masuk semula."
+      },
+      {
+        "title": "Aplikasi natif dan CLI",
+        "body": "Aplikasi dulang yang kemas untuk Windows, macOS dan Linux / SteamOS, berserta baris arahan yang boleh diautomasikan dengan skrip."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Soalan, dijawab",
+    "items": [
+      {
+        "q": "Kawan saya perlu Porthole juga ke?",
+        "a": "Ya. Rakan anda perlu memasang Porthole dan menyertai lobi anda."
+      },
+      {
+        "q": "Saya perlu port forwarding atau IP awam ke?",
+        "a": "Anda boleh menjadi hos di sebalik NAT atau CGNAT tanpa alamat IP awam dan tanpa menetapkan pemajuan port pada penghala."
+      },
+      {
+        "q": "Boleh ke saya main game LAN menerusi internet dengannya?",
+        "a": "Jika permainan memaparkan senarai pelayan LAN, aktifkan tambahan LAN maya. Rakan dalam LAN maya yang sama boleh mencari permainan anda dalam senarai itu."
+      },
+      {
+        "q": "Boleh ke orang yang saya kongsi port dengannya nampak rangkaian atau fail saya?",
+        "a": "Apabila anda berkongsi port tertentu, rakan anda boleh menggunakan port yang mereka terima. Dalam LAN maya, tembok api menyekat perkhidmatan lazim secara lalai. Pemain lain mungkin boleh mencapai perkhidmatan lain yang menerima sambungan melalui antara muka rangkaian maya."
+      },
+      {
+        "q": "Macam mana pula dengan kependaman?",
+        "a": "Trafik disalurkan menerusi rangkaian Steam, sama ada terus peer-to-peer atau menerusi relay Valve. Kependaman bergantung pada laluan sambungan antara pemain."
+      },
+      {
+        "q": "Betul ke ia percuma?",
+        "a": "Ya. Anda boleh menjadi hos atau menyertai permainan rakan secara percuma. Pek berbayar hanya mengubah penampilan Porthole."
+      }
+    ]
+  },
+  "support": {
+    "body": "Anda boleh menjadi hos dan menyertai permainan secara percuma. Pek ini membolehkan anda mengubah rupa Porthole sambil menyokong pembangunannya.",
+    "upcoming": "Akan datang",
+    "packs": {
+      "supporter": "Sokong pembangunan Porthole dan serikan profil lobi anda dengan sentuhan emas. Padankan sepanduk dengan bingkai avatar, buat nama anda berkilau atau pakai lencana supporter yang memaparkan tarikh anda memperoleh pek ini.",
+      "halloween": "Raikan Halloween di Porthole dengan lima latar seram, lencana bergambar dan dua gaya nama beranimasi.",
+      "neon": "Hiasi lobi Porthole dengan lampu neon, matahari terbenam bergaya synthwave dan sepanduk ping pong beranimasi. Nama anda boleh bersinar ungu atau berkelip seperti mentol lama.",
+      "winter": "Hadirkan suasana musim sejuk ke lobi Porthole dengan aurora, salji dan lampu hiasan yang bertukar warna. Hiasi avatar anda dengan bingkai dan serlahkan nama anda dengan kilauan bintang."
+    }
+  },
+  "security": {
+    "title": "Privasi dan keselamatan",
+    "intro": "Apabila anda berkongsi port tertentu, rakan anda boleh menggunakan port yang mereka terima. Dalam LAN maya, tembok api menyekat perkhidmatan lazim secara lalai. Pemain lain mungkin boleh mencapai perkhidmatan lain yang menerima sambungan melalui antara muka rangkaian maya.",
+    "sections": [
+      {
+        "heading": "Tetapan lobi",
+        "body": "Hos boleh menetapkan kata laluan lobi, mengeluarkan pemain atau menyekat mereka daripada masuk semula. Keluar daripada lobi untuk memutuskan sambungan."
+      },
+      {
+        "heading": "Alamat IP anda",
+        "body": "Dalam sambungan langsung, pemain lain boleh melihat alamat IP anda. Pilih \"Force relay\" dalam tetapan sambungan untuk menyalurkan trafik permainan melalui Steam."
+      },
+      {
+        "heading": "Laporan diagnostik",
+        "body": "Secara lalai, Porthole meminta kebenaran sebelum menghantar laporan diagnostik. Laporan ini mengandungi log Porthole dan penggunaan memori. ID Steam disamarkan dan laporan hanya dihantar kepada pembangun."
+      }
+    ],
+    "backHome": "Kembali ke laman utama"
+  },
+  "downloads": {
+    "version": "Versi",
+    "notes": "Log perubahan",
+    "source": "Kod sumber",
+    "macHelp": "Cara membuka pada macOS",
+    "macSteps": "Seret Porthole ke Aplikasi dan cuba bukanya. Jika macOS tidak dapat mengesahkannya, tutup amaran. Dalam Seting Sistem → Privasi & Keselamatan, benarkan Porthole dibuka dan sahkan.",
+    "compatibility": "Ini versi kendiri. Semua pemain dalam lobi perlu menggunakan versi ini. Pemain yang menggunakan versi Steam tidak boleh menyertai lobi."
+  },
+  "footer": {
+    "links": {
+      "security": "Privasi dan keselamatan",
+      "steam": "Halaman Steam",
+      "support": "Sokong kami",
+      "github": "GitHub",
+      "discord": "Discord",
+      "studio": "SeStudio",
+      "download": "Muat turun"
+    },
+    "copyright": "© SeStudio"
+  },
+  "misc": {
+    "changeLanguage": "Tukar bahasa"
+  },
+  "demo": {
+    "heading": "Satu kod kongsi, dan kawan anda pun masuk",
+    "body": "Kawan join guna kod kongsi ringkas atau terus daripada senarai kawan Steam mereka sendiri.",
+    "caption": "Porthole menghos server game sementara seorang kawan menyertai menerusi Steam.",
+    "scene": {
+      "player": "Pemain",
+      "lines": [
+        "hai",
+        "helo",
+        "jom masuk"
+      ],
+      "copy": "Tunjukkan kod dan salin untuk rakan anda",
+      "paste": "Tampal kod untuk menyertai lobi",
+      "done": "Jom main",
+      "latency": "28 ms",
+      "status_hosting": "Hos",
+      "action_lobby_config": "Tetapan lobi",
+      "action_friends": "Rakan",
+      "action_leave": "Keluar",
+      "action_support": "Sokong kami",
+      "members_title": "Ahli",
+      "chat_title": "Sembang",
+      "chat_input": "Mesej",
+      "action_send": "Hantar",
+      "ports_sharing": "Perkongsian",
+      "card_welcome": "Selamat datang ke Porthole",
+      "welcome_intro": "Main bersama melalui Steam. Pilih satu untuk bermula.",
+      "home_recent_empty": "Anda belum menyertai mana-mana lobi. Hos yang pernah anda sertai akan dipaparkan di sini.",
+      "card_join": "Sertai lobi",
+      "join_code": "Kod perkongsian",
+      "action_join": "Sertai",
+      "join_tab_browser": "Senarai lobi",
+      "discord_hosting": "Mengehos Minecraft",
+      "approve": "Luluskan port yang ingin digunakan",
+      "connect": "Gunakan alamat setempat dalam permainan anda",
+      "action_approve": "Luluskan",
+      "action_approve_all": "Luluskan semua",
+      "action_revoke": "Batalkan",
+      "action_remap": "Petakan semula",
+      "action_broadcast_all": "Siarkan semua",
+      "action_session_approvals": "Diluluskan (0)"
+    }
+  }
+}

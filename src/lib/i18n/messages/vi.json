@@ -1,0 +1,208 @@
+{
+  "nav": {
+    "how": "Cách hoạt động",
+    "faq": "Hỏi đáp",
+    "security": "Bảo mật",
+    "wishlist": "Tải trên Steam"
+  },
+  "meta": {
+    "homeTitle": "Chơi game LAN cùng bạn bè qua Internet | Porthole",
+    "homeDescription": "Chơi game LAN qua Internet hoặc chia sẻ máy chủ riêng với bạn bè trên Steam. Tham gia qua Steam hoặc mã phòng. Không cần chuyển tiếp cổng hay IP công cộng.",
+    "securityTitle": "Quyền riêng tư và bảo mật - Porthole",
+    "securityDescription": "Khi bạn chia sẻ từng cổng, bạn bè có thể sử dụng những cổng họ chấp nhận. Trên LAN ảo, tường lửa mặc định chặn các dịch vụ thông dụng. Những dịch vụ khác nhận kết nối qua giao diện mạng ảo vẫn có thể cho phép người chơi khác truy cập.",
+    "ogAlt": "Porthole - chia sẻ cổng nội bộ qua Steam"
+  },
+  "hero": {
+    "title": "Chơi game LAN và game tự host cùng",
+    "titleAccent": "bạn bè ở khắp nơi",
+    "sub": "Chạy máy chủ game ngay trên PC của bạn. Nếu game tìm máy chủ trong mạng nội bộ, hãy bật LAN ảo. Bạn bè có thể vào phòng Porthole qua Steam hoặc bằng mã phòng.",
+    "ctaPrimary": "Tải trên Steam",
+    "ctaSecondary": "Xem cách hoạt động",
+    "note": "Miễn phí · Windows · macOS · Linux / SteamOS (Steam Deck, Steam Frame)",
+    "badge": "Đã có trên Steam",
+    "points": [
+      "Khỏi mở cổng",
+      "Khỏi cần IP tĩnh"
+    ]
+  },
+  "how": {
+    "heading": "Dữ liệu game của bạn, đi qua đường hầm Steam",
+    "body": "Bạn có thể mở máy chủ ngay cả khi dùng NAT hoặc CGNAT, không cần địa chỉ IP công cộng hay chuyển tiếp cổng trên bộ định tuyến.",
+    "steps": [
+      {
+        "title": "Tạo một lobby",
+        "body": "Khởi động máy chủ trò chơi và chia sẻ cổng mà máy chủ sử dụng. Nếu trò chơi tìm người chơi khác qua mạng nội bộ, hãy bật LAN ảo trong phòng."
+      },
+      {
+        "title": "Mời bạn bè",
+        "body": "Bạn bè vào bằng một mã chia sẻ ngắn, hoặc ngay từ danh sách bạn bè Steam của họ."
+      },
+      {
+        "title": "Chơi cùng nhau",
+        "body": "Bạn bè chấp nhận cổng được chia sẻ rồi nhập địa chỉ hiển thị trong Porthole vào trò chơi. Để chơi qua LAN, mọi người cùng tham gia LAN ảo từ phòng. Sau đó bạn bè có thể tìm thấy máy chủ của bạn trong danh sách máy chủ LAN của trò chơi."
+      }
+    ],
+    "diagram": {
+      "hostTitle": "Bạn (host)",
+      "hostGame": "Server game",
+      "guestTitle": "Bạn bè (người vào)",
+      "guestGame": "Game của họ",
+      "network": "Mạng của Steam"
+    },
+    "alt": "Porthole kết nối bạn bè với cổng máy chủ game được chia sẻ qua mạng Steam.",
+    "motion": "Chuyển động của sơ đồ"
+  },
+  "features": {
+    "heading": "Sinh ra để host game đúng nghĩa",
+    "items": [
+      {
+        "title": "Cổng máy chủ game",
+        "body": "Chia sẻ cổng TCP hoặc UDP của máy chủ game. Bạn bè nhập địa chỉ hiển thị trên Porthole của họ vào game để kết nối."
+      },
+      {
+        "title": "LAN ảo",
+        "body": "Nếu game có danh sách máy chủ LAN, hãy bật tiện ích LAN ảo. Bạn bè cùng mạng LAN ảo có thể tìm thấy game của bạn trong danh sách đó."
+      },
+      {
+        "title": "Tự dò cổng",
+        "body": "Trỏ Porthole tới một game đang chạy là nó tìm ra ngay những cổng game đang lắng nghe. Khỏi phải tra cứu thủ công."
+      },
+      {
+        "title": "Vào bằng mã hoặc danh sách bạn bè",
+        "body": "Bạn bè vào bằng một mã chia sẻ ngắn, hoặc ngay từ danh sách bạn bè Steam của bạn."
+      },
+      {
+        "title": "Cài đặt phòng",
+        "body": "Chủ phòng có thể đặt mật khẩu, mời người chơi ra khỏi phòng hoặc cấm họ vào lại."
+      },
+      {
+        "title": "Ứng dụng gốc và CLI",
+        "body": "Một ứng dụng gọn gàng chạy từ khay hệ thống trên Windows, macOS và Linux / SteamOS, kèm giao diện dòng lệnh để viết script."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Giải đáp thắc mắc",
+    "items": [
+      {
+        "q": "Bạn bè của tôi có cần cài Porthole không?",
+        "a": "Có. Bạn bè cần cài Porthole rồi vào phòng của bạn."
+      },
+      {
+        "q": "Tôi có cần mở cổng hay có IP tĩnh không?",
+        "a": "Bạn có thể mở máy chủ ngay cả khi dùng NAT hoặc CGNAT, không cần địa chỉ IP công cộng hay chuyển tiếp cổng trên bộ định tuyến."
+      },
+      {
+        "q": "Tôi có chơi được game LAN qua internet với nó không?",
+        "a": "Nếu game có danh sách máy chủ LAN, hãy bật tiện ích LAN ảo. Bạn bè cùng mạng LAN ảo có thể tìm thấy game của bạn trong danh sách đó."
+      },
+      {
+        "q": "Người tôi chia sẻ có thấy được mạng hay tệp của tôi không?",
+        "a": "Khi bạn chia sẻ từng cổng, bạn bè có thể sử dụng những cổng họ chấp nhận. Trên LAN ảo, tường lửa mặc định chặn các dịch vụ thông dụng. Những dịch vụ khác nhận kết nối qua giao diện mạng ảo vẫn có thể cho phép người chơi khác truy cập."
+      },
+      {
+        "q": "Còn độ trễ thì sao?",
+        "a": "Dữ liệu đi qua mạng của Steam, ngang hàng trực tiếp hoặc qua relay của Valve. Độ trễ phụ thuộc vào đường truyền giữa người chơi."
+      },
+      {
+        "q": "Có thật sự miễn phí không?",
+        "a": "Có. Bạn có thể mở phòng hoặc tham gia trò chơi của bạn bè miễn phí. Các gói trả phí chỉ thay đổi giao diện Porthole."
+      }
+    ]
+  },
+  "support": {
+    "body": "Tạo phòng và tham gia chơi đều miễn phí. Các gói này giúp bạn đổi giao diện Porthole và ủng hộ việc phát triển ứng dụng.",
+    "upcoming": "Sắp ra mắt",
+    "packs": {
+      "supporter": "Ủng hộ việc phát triển Porthole và thêm chút sắc vàng cho hồ sơ của bạn trong phòng. Phối banner với khung ảnh đại diện, cho tên bạn lấp lánh hoặc đeo huy hiệu supporter kèm ngày bạn nhận gói.",
+      "halloween": "Đón Halloween trong Porthole với năm hình nền ma quái, huy hiệu có hình minh họa và hai kiểu tên động.",
+      "neon": "Trang trí phòng Porthole bằng đèn neon, hoàng hôn phong cách synthwave và banner với quả bóng bàn nảy qua lại. Tên của bạn có thể phát sáng màu tím hoặc nhấp nháy như bóng đèn cũ.",
+      "winter": "Mang không khí mùa đông vào phòng Porthole với cực quang, tuyết rơi và dây đèn lần lượt đổi màu. Chọn khung cho ảnh đại diện và tô điểm tên bạn bằng ánh sao lấp lánh."
+    }
+  },
+  "security": {
+    "title": "Quyền riêng tư và bảo mật",
+    "intro": "Khi bạn chia sẻ từng cổng, bạn bè có thể sử dụng những cổng họ chấp nhận. Trên LAN ảo, tường lửa mặc định chặn các dịch vụ thông dụng. Những dịch vụ khác nhận kết nối qua giao diện mạng ảo vẫn có thể cho phép người chơi khác truy cập.",
+    "sections": [
+      {
+        "heading": "Cài đặt phòng",
+        "body": "Chủ phòng có thể đặt mật khẩu, mời người chơi ra khỏi phòng hoặc cấm họ vào lại. Rời phòng để ngắt kết nối."
+      },
+      {
+        "heading": "Địa chỉ IP của bạn",
+        "body": "Khi kết nối trực tiếp, người chơi bên kia có thể thấy địa chỉ IP của bạn. Chọn \"Bắt buộc qua máy chủ Steam\" trong cài đặt kết nối để dữ liệu của game đi qua máy chủ Steam."
+      },
+      {
+        "heading": "Báo cáo chẩn đoán",
+        "body": "Theo mặc định, Porthole sẽ hỏi trước khi gửi báo cáo chẩn đoán. Báo cáo gồm nhật ký của Porthole và các số liệu bộ nhớ, trong đó Steam id đã được che. Báo cáo chỉ được gửi cho nhà phát triển."
+      }
+    ],
+    "backHome": "Về trang chủ"
+  },
+  "downloads": {
+    "version": "Phiên bản",
+    "notes": "Nhật ký thay đổi",
+    "source": "Mã nguồn",
+    "macHelp": "Cách mở trên macOS",
+    "macSteps": "Kéo Porthole vào Ứng dụng và thử mở. Nếu macOS không thể xác minh, hãy đóng cảnh báo. Trong Cài đặt hệ thống → Quyền riêng tư & Bảo mật, chọn Vẫn mở bên cạnh Porthole rồi xác nhận.",
+    "compatibility": "Đây là bản độc lập. Mọi người trong phòng đều cần dùng bản này. Người dùng bản Steam không thể tham gia."
+  },
+  "footer": {
+    "links": {
+      "security": "Quyền riêng tư và bảo mật",
+      "steam": "Trang Steam",
+      "support": "Ủng hộ tụi mình",
+      "github": "GitHub",
+      "discord": "Discord",
+      "studio": "SeStudio",
+      "download": "Tải xuống"
+    },
+    "copyright": "© SeStudio"
+  },
+  "misc": {
+    "changeLanguage": "Đổi ngôn ngữ"
+  },
+  "demo": {
+    "heading": "Một mã chia sẻ là bạn bè vào được ngay",
+    "body": "Bạn bè vào bằng một mã chia sẻ ngắn, hoặc ngay từ danh sách bạn bè Steam của họ.",
+    "caption": "Porthole đang host một server game trong khi một người bạn vào qua Steam.",
+    "scene": {
+      "player": "Người chơi",
+      "lines": [
+        "chào",
+        "chào bạn",
+        "vào đi"
+      ],
+      "copy": "Hiện mã rồi sao chép để gửi cho bạn bè",
+      "paste": "Dán mã để vào phòng",
+      "done": "Đến lúc chơi rồi",
+      "latency": "28 ms",
+      "status_hosting": "Đang chủ phòng",
+      "action_lobby_config": "Cài đặt phòng",
+      "action_friends": "Bạn bè",
+      "action_leave": "Rời đi",
+      "action_support": "Ủng hộ chúng tôi",
+      "members_title": "Thành viên",
+      "chat_title": "Trò chuyện",
+      "chat_input": "tin nhắn",
+      "action_send": "Gửi",
+      "ports_sharing": "Đang chia sẻ",
+      "card_welcome": "Chào mừng đến với Porthole",
+      "welcome_intro": "Chơi cùng nhau qua Steam. Chọn một mục để bắt đầu.",
+      "home_recent_empty": "Bạn chưa vào phòng của ai. Các chủ phòng bạn vào sẽ hiện ở đây.",
+      "card_join": "Tham gia phòng",
+      "join_code": "Mã tham gia",
+      "action_join": "Tham gia",
+      "join_tab_browser": "Danh sách phòng",
+      "discord_hosting": "Đang làm chủ phòng Minecraft",
+      "approve": "Duyệt các cổng bạn muốn dùng",
+      "connect": "Nhập địa chỉ cục bộ trong game",
+      "action_approve": "Chấp nhận",
+      "action_approve_all": "Chấp nhận tất cả",
+      "action_revoke": "Thu hồi",
+      "action_remap": "Đổi cổng",
+      "action_broadcast_all": "Phát tất cả",
+      "action_session_approvals": "Đã chấp nhận (0)"
+    }
+  }
+}

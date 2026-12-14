@@ -1,0 +1,208 @@
+{
+  "nav": {
+    "how": "工作原理",
+    "faq": "常见问题",
+    "security": "安全性",
+    "wishlist": "在 Steam 获取"
+  },
+  "meta": {
+    "homeTitle": "和远方的好友一起玩局域网游戏 | Porthole",
+    "homeDescription": "通过互联网玩局域网游戏，或把自己搭建的游戏服务器分享给 Steam 好友。可通过 Steam 或分享码加入。无需端口转发或公网 IP。",
+    "securityTitle": "隐私与安全 - Porthole",
+    "securityDescription": "如果你共享单个端口，好友就可以使用他们接受的端口。在虚拟局域网中，防火墙默认屏蔽常见服务。其他通过虚拟网络接口接收连接的服务仍可能被大厅内的玩家访问。",
+    "ogAlt": "Porthole - 通过 Steam 分享本地端口"
+  },
+  "hero": {
+    "title": "和好友一起玩",
+    "titleAccent": "局域网游戏，或在自己的服务器上联机",
+    "sub": "在自己的电脑上开服。如果游戏需要在局域网里搜索服务器，就开启虚拟局域网。好友可以通过 Steam 好友列表或邀请码加入你的 Porthole 大厅。",
+    "ctaPrimary": "在 Steam 获取",
+    "ctaSecondary": "看看工作原理",
+    "note": "免费 · Windows · macOS · Linux / SteamOS（Steam Deck、Steam Frame）",
+    "badge": "现已登陆 Steam",
+    "points": [
+      "无需端口映射",
+      "无需公网 IP"
+    ]
+  },
+  "how": {
+    "heading": "你的游戏流量，通过 Steam 建立通道",
+    "body": "即使在 NAT 或 CGNAT 环境下也能开服，无需公网 IP，也不用在路由器上设置端口转发。",
+    "steps": [
+      {
+        "title": "创建房间",
+        "body": "启动游戏服务器并共享它使用的端口。如果游戏会在局域网中查找其他玩家，可以改为在大厅里启用虚拟局域网。"
+      },
+      {
+        "title": "邀请好友",
+        "body": "好友用一串简短的分享码，或直接从自己的 Steam 好友列表加入。"
+      },
+      {
+        "title": "一起开玩",
+        "body": "好友接受共享端口后，在游戏中输入 Porthole 显示的地址即可连接。如果通过局域网游玩，所有人先从大厅加入虚拟局域网，好友就能在游戏的局域网服务器列表中找到你的服务器。"
+      }
+    ],
+    "diagram": {
+      "hostTitle": "你（房主）",
+      "hostGame": "游戏服务器",
+      "guestTitle": "好友（客人）",
+      "guestGame": "他们的游戏",
+      "network": "Steam 网络"
+    },
+    "alt": "Porthole 通过 Steam 网络将好友连接到游戏服务器的共享端口。",
+    "motion": "播放示意图动画"
+  },
+  "features": {
+    "heading": "为真正的游戏托管而生",
+    "items": [
+      {
+        "title": "游戏服务器端口",
+        "body": "共享游戏服务器使用的 TCP 或 UDP 端口。好友在自己的 Porthole 中查看地址，将其输入游戏即可连接。"
+      },
+      {
+        "title": "虚拟局域网",
+        "body": "如果游戏带有局域网服务器列表，请启用虚拟局域网插件。加入同一虚拟局域网的好友就能在列表中找到你的游戏。"
+      },
+      {
+        "title": "自动识别端口",
+        "body": "把 Porthole 指向正在运行的游戏，它就能找出游戏正在监听的端口，不必自己动手查。"
+      },
+      {
+        "title": "凭分享码或好友列表加入",
+        "body": "好友用一串简短的分享码，或直接从你的 Steam 好友列表加入。"
+      },
+      {
+        "title": "大厅设置",
+        "body": "房主可以设置大厅密码，也可以踢出或封禁玩家。"
+      },
+      {
+        "title": "原生应用与命令行",
+        "body": "面向 Windows、macOS 与 Linux / SteamOS 的清爽托盘应用，另附可用于脚本的命令行。"
+      }
+    ]
+  },
+  "faq": {
+    "heading": "你想问的，都在这里",
+    "items": [
+      {
+        "q": "我的好友也需要装 Porthole 吗？",
+        "a": "需要。好友安装 Porthole 后就可以加入你的大厅。"
+      },
+      {
+        "q": "我需要端口映射或公网 IP 吗？",
+        "a": "即使在 NAT 或 CGNAT 环境下也能开服，无需公网 IP，也不用在路由器上设置端口转发。"
+      },
+      {
+        "q": "我能用它隔着互联网玩局域网游戏吗？",
+        "a": "如果游戏带有局域网服务器列表，请启用虚拟局域网插件。加入同一虚拟局域网的好友就能在列表中找到你的游戏。"
+      },
+      {
+        "q": "我分享的对象能看到我的网络或文件吗？",
+        "a": "如果你共享单个端口，好友就可以使用他们接受的端口。在虚拟局域网中，防火墙默认屏蔽常见服务。其他通过虚拟网络接口接收连接的服务仍可能被大厅内的玩家访问。"
+      },
+      {
+        "q": "延迟会怎么样？",
+        "a": "流量通过 Steam 网络传输，要么点对点直连，要么走 Valve 的中继。延迟取决于玩家之间的网络路径。"
+      },
+      {
+        "q": "真的免费吗？",
+        "a": "免费。创建和加入游戏都不用付费。可选的付费内容只改变 Porthole 的外观。"
+      }
+    ]
+  },
+  "support": {
+    "body": "创建和加入游戏均免费。购买装饰包可以改变 Porthole 的外观，也能支持后续开发。",
+    "upcoming": "即将推出",
+    "packs": {
+      "supporter": "支持 Porthole 的开发，给你的大厅资料添一抹金色。选个横幅，配上头像框，让名字闪闪发光，或是戴上 supporter 徽章，显示你从哪天开始支持 Porthole。",
+      "halloween": "用五款幽灵主题背景、带插画的徽章和两款动态昵称样式，给 Porthole 添点万圣节气氛。",
+      "neon": "用霓虹灯管和合成波落日装点你的 Porthole 大厅，让横幅上的乒乓球来回飞舞。你的昵称可以泛起紫色光晕，也可以像老灯泡一样忽明忽暗。",
+      "winter": "用极光、飘雪和依次变色的彩灯，给你的 Porthole 大厅添点冬意。挑一款头像框，再让旁边的昵称闪起星光。"
+    }
+  },
+  "security": {
+    "title": "隐私与安全",
+    "intro": "如果你共享单个端口，好友就可以使用他们接受的端口。在虚拟局域网中，防火墙默认屏蔽常见服务。其他通过虚拟网络接口接收连接的服务仍可能被大厅内的玩家访问。",
+    "sections": [
+      {
+        "heading": "大厅设置",
+        "body": "房主可以设置大厅密码，也可以踢出或封禁玩家。离开大厅即可断开连接。"
+      },
+      {
+        "heading": "你的 IP 地址",
+        "body": "直连时，对方可以看到你的 IP 地址。如果希望游戏流量经由 Steam 转发，请在连接设置中选择\"强制中转\"。"
+      },
+      {
+        "heading": "诊断报告",
+        "body": "默认情况下，Porthole 会在发送诊断报告前征求你的同意。报告包含 Porthole 的日志和内存数据，其中的 Steam ID 已被隐去。报告只发送给开发者。"
+      }
+    ],
+    "backHome": "返回首页"
+  },
+  "downloads": {
+    "version": "版本",
+    "notes": "更新日志",
+    "source": "源代码",
+    "macHelp": "如何在 macOS 上运行",
+    "macSteps": "将 Porthole 拖入“应用程序”并尝试打开。如果 macOS 无法验证应用，请关闭提示。在“系统设置”→“隐私与安全性”中，点按 Porthole 旁的“仍要打开”并确认。",
+    "compatibility": "这是独立版。同一大厅的所有玩家都需要使用独立版，Steam 版玩家无法加入。"
+  },
+  "footer": {
+    "links": {
+      "security": "隐私与安全",
+      "steam": "Steam 页面",
+      "support": "支持我们",
+      "github": "GitHub",
+      "discord": "Discord",
+      "studio": "SeStudio",
+      "download": "下载"
+    },
+    "copyright": "© SeStudio"
+  },
+  "misc": {
+    "changeLanguage": "切换语言"
+  },
+  "demo": {
+    "heading": "一串分享码，好友就进来了",
+    "body": "好友用一串简短的分享码，或直接从自己的 Steam 好友列表加入。",
+    "caption": "Porthole 正在托管一台游戏服务器，好友通过 Steam 加入进来。",
+    "scene": {
+      "player": "玩家",
+      "lines": [
+        "嗨",
+        "你好",
+        "进来吧"
+      ],
+      "copy": "显示并复制代码，发给好友",
+      "paste": "粘贴代码加入大厅",
+      "done": "开始游戏吧",
+      "latency": "28 ms",
+      "status_hosting": "主持中",
+      "action_lobby_config": "大厅设置",
+      "action_friends": "好友",
+      "action_leave": "离开",
+      "action_support": "支持我们",
+      "members_title": "成员",
+      "chat_title": "聊天",
+      "chat_input": "输入消息",
+      "action_send": "发送",
+      "ports_sharing": "共享中",
+      "card_welcome": "欢迎使用 Porthole",
+      "welcome_intro": "通过 Steam 一起玩游戏。选择一项开始吧。",
+      "home_recent_empty": "你还没有加入过任何人。加入过的房主会显示在这里。",
+      "card_join": "加入大厅",
+      "join_code": "分享码",
+      "action_join": "加入",
+      "join_tab_browser": "大厅列表",
+      "discord_hosting": "正在主持 Minecraft",
+      "approve": "确认要使用的端口",
+      "connect": "在游戏里输入本地地址",
+      "action_approve": "批准",
+      "action_approve_all": "全部批准",
+      "action_revoke": "收回",
+      "action_remap": "改端口",
+      "action_broadcast_all": "全部广播",
+      "action_session_approvals": "已批准 (0)"
+    }
+  }
+}

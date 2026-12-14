@@ -1,0 +1,208 @@
+{
+  "nav": {
+    "how": "Jak to działa",
+    "faq": "FAQ",
+    "security": "Bezpieczeństwo",
+    "wishlist": "Pobierz na Steam"
+  },
+  "meta": {
+    "homeTitle": "Graj ze znajomymi w gry LAN przez internet | Porthole",
+    "homeDescription": "Graj ze znajomymi ze Steam przez sieć LAN w internecie lub udostępnij własny serwer. Dołącz przez Steam lub kodem lobby. Bez przekierowywania portów i bez publicznego adresu IP.",
+    "securityTitle": "Prywatność i bezpieczeństwo - Porthole",
+    "securityDescription": "Gdy udostępniasz pojedyncze porty, znajomi mogą korzystać z tych, które zaakceptują. W wirtualnej sieci LAN zapora domyślnie blokuje popularne usługi. Inne usługi przyjmujące połączenia przez interfejs wirtualny mogą być dostępne dla pozostałych graczy.",
+    "ogAlt": "Porthole - udostępnianie lokalnych portów przez Steam"
+  },
+  "hero": {
+    "title": "Graj w gry LAN i z własnym serwerem ze",
+    "titleAccent": "znajomymi z dowolnego miejsca",
+    "sub": "Uruchom serwer gry na swoim komputerze. Jeśli gra szuka serwerów w sieci lokalnej, włącz wirtualną sieć LAN. Znajomi mogą dołączyć do twojego lobby w Porthole przez Steam lub za pomocą kodu.",
+    "ctaPrimary": "Pobierz na Steam",
+    "ctaSecondary": "Zobacz, jak to działa",
+    "note": "Za darmo · Windows · macOS · Linux / SteamOS (Steam Deck, Steam Frame)",
+    "badge": "Dostępna na Steam",
+    "points": [
+      "Bez przekierowania portów",
+      "Bez publicznego IP"
+    ]
+  },
+  "how": {
+    "heading": "Ruch Twojej gry, tunelowany przez Steam",
+    "body": "Serwer działa także za NAT lub CGNAT. Nie potrzebujesz publicznego adresu IP ani przekierowania portów na routerze.",
+    "steps": [
+      {
+        "title": "Utwórz lobby",
+        "body": "Uruchom serwer gry i udostępnij jego port. Jeśli gra szuka innych graczy w sieci lokalnej, włącz w lobby wirtualną sieć LAN."
+      },
+      {
+        "title": "Zaproś znajomych",
+        "body": "Znajomi dołączają przez krótki kod albo ze swojej listy znajomych Steam."
+      },
+      {
+        "title": "Grajcie razem",
+        "body": "Znajomi akceptują udostępniony port i wpisują w grze adres podany przez Porthole. Aby zagrać przez LAN, wszyscy dołączcie z lobby do wirtualnej sieci LAN. Znajomi znajdą wtedy twój serwer na liście serwerów lokalnych w grze."
+      }
+    ],
+    "diagram": {
+      "hostTitle": "Ty (host)",
+      "hostGame": "Serwer gry",
+      "guestTitle": "Znajomy (gość)",
+      "guestGame": "Jego gra",
+      "network": "Sieć Steam"
+    },
+    "alt": "Porthole łączy znajomego z udostępnionym portem serwera gry przez sieć Steam.",
+    "motion": "Animuj schemat"
+  },
+  "features": {
+    "heading": "Stworzone do prawdziwego hostowania gier",
+    "items": [
+      {
+        "title": "Porty serwera gry",
+        "body": "Udostępnij port TCP lub UDP serwera gry. Znajomi mogą się połączyć, wpisując w grze adres widoczny u nich w Porthole."
+      },
+      {
+        "title": "Wirtualna sieć LAN",
+        "body": "Jeśli gra ma przeglądarkę serwerów LAN, włącz dodatek wirtualnej sieci LAN. Znajomi w tej samej sieci wirtualnej znajdą twoją grę na liście serwerów."
+      },
+      {
+        "title": "Automatyczne wykrywanie portów",
+        "body": "Wskaż Porthole uruchomioną grę, a znajdzie porty, na których nasłuchuje. Bez ręcznego szukania."
+      },
+      {
+        "title": "Dołączanie przez kod lub listę znajomych",
+        "body": "Znajomi dołączają za pomocą krótkiego kodu albo prosto z Twojej listy znajomych Steam."
+      },
+      {
+        "title": "Ustawienia lobby",
+        "body": "Możesz zabezpieczyć lobby hasłem. Jako gospodarz możesz wyrzucić gracza lub zablokować mu dostęp."
+      },
+      {
+        "title": "Natywna aplikacja i CLI",
+        "body": "Przejrzysta aplikacja w zasobniku systemowym dla Windows, macOS i Linux / SteamOS oraz wiersz poleceń do skryptów."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Odpowiadamy na pytania",
+    "items": [
+      {
+        "q": "Czy znajomi też potrzebują Porthole?",
+        "a": "Tak. Znajomi instalują Porthole i dołączają do twojego lobby."
+      },
+      {
+        "q": "Czy potrzebuję przekierowania portów albo publicznego IP?",
+        "a": "Serwer działa także za NAT lub CGNAT. Nie potrzebujesz publicznego adresu IP ani przekierowania portów na routerze."
+      },
+      {
+        "q": "Czy mogę w ten sposób grać w gry LAN przez internet?",
+        "a": "Jeśli gra ma przeglądarkę serwerów LAN, włącz dodatek wirtualnej sieci LAN. Znajomi w tej samej sieci wirtualnej znajdą twoją grę na liście serwerów."
+      },
+      {
+        "q": "Czy osoby, którym udostępniam porty, widzą moją sieć lub pliki?",
+        "a": "Gdy udostępniasz pojedyncze porty, znajomi mogą korzystać z tych, które zaakceptują. W wirtualnej sieci LAN zapora domyślnie blokuje popularne usługi. Inne usługi przyjmujące połączenia przez interfejs wirtualny mogą być dostępne dla pozostałych graczy."
+      },
+      {
+        "q": "A co z opóźnieniami?",
+        "a": "Ruch przechodzi tunelem przez sieć Steam, która kieruje każde połączenie bezpośrednio peer-to-peer albo przez relay Valve. Opóźnienie zależy od trasy połączenia między graczami."
+      },
+      {
+        "q": "Czy naprawdę jest za darmo?",
+        "a": "Tak. Możesz bezpłatnie założyć grę albo dołączyć do znajomych. Płatne dodatki zmieniają tylko wygląd Porthole."
+      }
+    ]
+  },
+  "support": {
+    "body": "Tworzenie rozgrywek i dołączanie do nich jest darmowe. Pakiety zmieniają wygląd Porthole, a ich zakup wspiera rozwój aplikacji.",
+    "upcoming": "Wkrótce",
+    "packs": {
+      "supporter": "Wesprzyj rozwój Porthole i dodaj złoty akcent do swojego profilu w lobby. Wybierz baner i ramkę awatara, dodaj blasku swojemu nickowi albo pokaż na odznace Supporter, od kiedy masz pakiet.",
+      "halloween": "Przygotuj Porthole na Halloween i wybierz jeden z pięciu upiornych motywów tła. Do tego masz odznaki z ilustracjami i dwa animowane style nicku.",
+      "neon": "Neonowe rurki, synthwave’owy zachód słońca i baner z animowaną partią ping-ponga w twoim lobby Porthole. Twój nick może świecić na fioletowo albo migotać jak stara żarówka.",
+      "winter": "Wprowadź zimę do lobby w Porthole dzięki zorzy polarnej, padającemu śniegowi i kolorowym lampkom. Dobierz ramkę do awatara i niech twój nick lśni tuż obok."
+    }
+  },
+  "security": {
+    "title": "Prywatność i bezpieczeństwo",
+    "intro": "Gdy udostępniasz pojedyncze porty, znajomi mogą korzystać z tych, które zaakceptują. W wirtualnej sieci LAN zapora domyślnie blokuje popularne usługi. Inne usługi przyjmujące połączenia przez interfejs wirtualny mogą być dostępne dla pozostałych graczy.",
+    "sections": [
+      {
+        "heading": "Ustawienia lobby",
+        "body": "Możesz zabezpieczyć lobby hasłem. Jako gospodarz możesz wyrzucić gracza lub zablokować mu dostęp. Opuść lobby, aby się rozłączyć."
+      },
+      {
+        "heading": "Twój adres IP",
+        "body": "Przy połączeniu bezpośrednim drugi gracz widzi twój adres IP. W ustawieniach połączenia możesz wybrać \"Wymuś serwery Steam\", żeby ruch z gry przechodził przez Steam."
+      },
+      {
+        "heading": "Raporty diagnostyczne",
+        "body": "Domyślnie Porthole pyta o zgodę przed wysłaniem raportu diagnostycznego. Zgłoszenie zawiera dziennik Porthole i dane o zużyciu pamięci, z ukrytymi identyfikatorami Steam. Trafia wyłącznie do twórcy."
+      }
+    ],
+    "backHome": "Powrót na stronę główną"
+  },
+  "downloads": {
+    "version": "Wersja",
+    "notes": "Lista zmian",
+    "source": "Kod źródłowy",
+    "macHelp": "Jak uruchomić na macOS",
+    "macSteps": "Przeciągnij Porthole do folderu Aplikacje i spróbuj otworzyć. Jeśli macOS nie może zweryfikować aplikacji, zamknij alert. W Ustawieniach systemowych → Prywatność i ochrona zezwól na otwarcie Porthole i potwierdź.",
+    "compatibility": "To wersja samodzielna. Muszą jej używać wszyscy gracze w poczekalni. Z wersji Steam nie da się dołączyć."
+  },
+  "footer": {
+    "links": {
+      "security": "Prywatność i bezpieczeństwo",
+      "steam": "Strona na Steam",
+      "support": "Wesprzyj nas",
+      "github": "GitHub",
+      "discord": "Discord",
+      "studio": "SeStudio",
+      "download": "Pobierz"
+    },
+    "copyright": "© SeStudio"
+  },
+  "misc": {
+    "changeLanguage": "Zmień język"
+  },
+  "demo": {
+    "heading": "Jeden kod i znajomy jest w grze",
+    "body": "Znajomi dołączają przez krótki kod albo ze swojej listy znajomych Steam.",
+    "caption": "Porthole hostuje serwer gry, gdy znajomy dołącza przez Steam.",
+    "scene": {
+      "player": "Gracz",
+      "lines": [
+        "hej",
+        "cześć",
+        "wbijaj"
+      ],
+      "copy": "Wyświetl kod i skopiuj go dla znajomego",
+      "paste": "Wklej kod, żeby dołączyć",
+      "done": "Możecie zaczynać",
+      "latency": "28 ms",
+      "status_hosting": "Hostowanie",
+      "action_lobby_config": "Ustawienia lobby",
+      "action_friends": "Znajomi",
+      "action_leave": "Wyjdź",
+      "action_support": "Wesprzyj nas",
+      "members_title": "Uczestnicy",
+      "chat_title": "Czat",
+      "chat_input": "wiadomość",
+      "action_send": "Wyślij",
+      "ports_sharing": "Udostępniane",
+      "card_welcome": "Witaj w Porthole",
+      "welcome_intro": "Graj razem przez Steam. Wybierz opcję, aby zacząć.",
+      "home_recent_empty": "Nie dołączono jeszcze do nikogo. Hosty, do których dołączysz, pojawią się tutaj.",
+      "card_join": "Dołącz do lobby",
+      "join_code": "Kod udostępniania",
+      "action_join": "Dołącz",
+      "join_tab_browser": "Lista lobby",
+      "discord_hosting": "Hostuje Minecraft",
+      "approve": "Zatwierdź porty, których chcesz użyć",
+      "connect": "Wpisz lokalny adres w grze",
+      "action_approve": "Zatwierdź",
+      "action_approve_all": "Zatwierdź wszystkie",
+      "action_revoke": "Cofnij",
+      "action_remap": "Zmień port",
+      "action_broadcast_all": "Rozgłaszaj wszystko",
+      "action_session_approvals": "Zatwierdzone (0)"
+    }
+  }
+}

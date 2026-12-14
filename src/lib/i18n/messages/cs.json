@@ -1,0 +1,208 @@
+{
+  "nav": {
+    "how": "Jak to funguje",
+    "faq": "Časté dotazy",
+    "security": "Zabezpečení",
+    "wishlist": "Získej na Steamu"
+  },
+  "meta": {
+    "homeTitle": "Hraj LAN hry s kamarády přes internet | Porthole",
+    "homeDescription": "Hraj LAN hry přes internet nebo sdílej vlastní herní server s přáteli ze Steamu. Připoj se přes Steam nebo kódem lobby. Přesměrování portů ani veřejnou IP adresu nepotřebuješ.",
+    "securityTitle": "Soukromí a zabezpečení - Porthole",
+    "securityDescription": "Když sdílíš jednotlivé porty, kamarádi mohou používat ty, které přijmou. Ve virtuální síti LAN firewall ve výchozím nastavení blokuje běžné služby. Ostatní služby, které přijímají spojení na virtuálním rozhraní, mohou být pro spoluhráče dostupné.",
+    "ogAlt": "Porthole - sdílení místních portů přes Steam"
+  },
+  "hero": {
+    "title": "Hraj hry po LAN i na vlastním serveru s",
+    "titleAccent": "kamarády odkudkoli",
+    "sub": "Spusť herní server na svém počítači. Pokud hra hledá servery v místní síti, zapni virtuální LAN. Kamarádi se můžou do tvé lobby v Porthole připojit přes Steam nebo pomocí kódu.",
+    "ctaPrimary": "Získej na Steamu",
+    "ctaSecondary": "Podívej se, jak to funguje",
+    "note": "Zdarma · Windows · macOS · Linux / SteamOS (Steam Deck, Steam Frame)",
+    "badge": "Už na Steamu",
+    "points": [
+      "Žádné otevírání portů",
+      "Žádná veřejná IP"
+    ]
+  },
+  "how": {
+    "heading": "Provoz tvé hry, tunelovaný přes Steam",
+    "body": "Server můžeš provozovat i za NAT nebo CGNAT. Veřejnou IP adresu ani přesměrování portů nepotřebuješ.",
+    "steps": [
+      {
+        "title": "Vytvoř lobby",
+        "body": "Spusť herní server a nasdílej jeho port. Pokud hra hledá ostatní hráče v místní síti, zapni v lobby virtuální LAN."
+      },
+      {
+        "title": "Pozvi kamarády",
+        "body": "Kamarádi se připojí přes krátký kód, nebo rovnou ze svého seznamu přátel na Steamu."
+      },
+      {
+        "title": "Hrajte spolu",
+        "body": "Kamarádi přijmou sdílený port a zadají ve hře adresu z Porthole. Pro hraní přes LAN se všichni z lobby připojte k virtuální LAN. Kamarádi pak najdou tvůj server ve hře v seznamu místních serverů."
+      }
+    ],
+    "diagram": {
+      "hostTitle": "Ty (hostitel)",
+      "hostGame": "Herní server",
+      "guestTitle": "Kamarád (připojuje se)",
+      "guestGame": "Jeho hra",
+      "network": "Síť Steamu"
+    },
+    "alt": "Porthole propojí kamaráda se sdíleným portem herního serveru přes síť Steamu.",
+    "motion": "Animovat schéma"
+  },
+  "features": {
+    "heading": "Stavěné na opravdové hostování her",
+    "items": [
+      {
+        "title": "Porty herního serveru",
+        "body": "Sdílej TCP nebo UDP port svého herního serveru. Kamarádi se připojí zadáním adresy, kterou jim ukáže Porthole, přímo ve hře."
+      },
+      {
+        "title": "Virtuální LAN",
+        "body": "Pokud hra nabízí seznam serverů v místní síti, zapni doplněk pro virtuální LAN. Kamarádi ve stejné virtuální síti najdou tvou hru v seznamu serverů."
+      },
+      {
+        "title": "Automatické hledání portů",
+        "body": "Namíříš Porthole na běžící hru a on sám najde porty, na kterých naslouchá. Nic nemusíš ručně dohledávat."
+      },
+      {
+        "title": "Připojení kódem nebo ze seznamu přátel",
+        "body": "Kamarádi se připojí krátkým kódem, nebo rovnou ze seznamu přátel na Steamu."
+      },
+      {
+        "title": "Nastavení lobby",
+        "body": "Lobby můžeš chránit heslem. Jako hostitel můžeš hráče vyhodit nebo jim zakázat vstup."
+      },
+      {
+        "title": "Nativní aplikace i CLI",
+        "body": "Přehledná aplikace v systémové liště pro Windows, macOS a Linux / SteamOS, plus příkazová řádka pro skriptování."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Odpovědi na otázky",
+    "items": [
+      {
+        "q": "Musí mít Porthole i moji kamarádi?",
+        "a": "Ano. Kamarádi si nainstalují Porthole a připojí se do tvé lobby."
+      },
+      {
+        "q": "Potřebuji otevírat porty nebo mít veřejnou IP?",
+        "a": "Server můžeš provozovat i za NAT nebo CGNAT. Veřejnou IP adresu ani přesměrování portů nepotřebuješ."
+      },
+      {
+        "q": "Můžu s ním hrát LAN hry přes internet?",
+        "a": "Pokud hra nabízí seznam serverů v místní síti, zapni doplněk pro virtuální LAN. Kamarádi ve stejné virtuální síti najdou tvou hru v seznamu serverů."
+      },
+      {
+        "q": "Uvidí lidé, kterým něco sdílím, moji síť nebo soubory?",
+        "a": "Když sdílíš jednotlivé porty, kamarádi mohou používat ty, které přijmou. Ve virtuální síti LAN firewall ve výchozím nastavení blokuje běžné služby. Ostatní služby, které přijímají spojení na virtuálním rozhraní, mohou být pro spoluhráče dostupné."
+      },
+      {
+        "q": "A co odezva?",
+        "a": "Provoz teče tunelem přes síť Steamu, buď přímo peer-to-peer, nebo přes relay od Valve. Odezva závisí na trase spojení mezi hráči."
+      },
+      {
+        "q": "Je to fakt zdarma?",
+        "a": "Ano. Založit hru i připojit se ke kamarádům můžeš zdarma. Placené balíčky mění jen vzhled Porthole."
+      }
+    ]
+  },
+  "support": {
+    "body": "Založení hry i připojení k ní je zdarma. Zakoupením balíčku si upravíš vzhled Porthole a podpoříš jeho vývoj.",
+    "upcoming": "Již brzy",
+    "packs": {
+      "supporter": "Podpoř vývoj Porthole a dolaď si profil v lobby. Vyber si banner a rámeček avatara, nech své jméno zazářit nebo na odznaku Supporter ukaž, odkdy máš balíček.",
+      "halloween": "Oslav Halloween v Porthole s pěti strašidelnými pozadími, obrázkovými odznaky a dvěma animovanými styly jména.",
+      "neon": "Neonové trubice, synthwaveový západ slunce a pingpongový zápas na banneru v lobby Porthole. Tvoje přezdívka může zářit fialově nebo poblikávat jako stará žárovka.",
+      "winter": "Přines do své lobby v Porthole trochu zimy. Vyber si polární záři, padající sníh nebo řetěz barevných světýlek. Ozdob si avatar a nech své jméno zazářit."
+    }
+  },
+  "security": {
+    "title": "Soukromí a zabezpečení",
+    "intro": "Když sdílíš jednotlivé porty, kamarádi mohou používat ty, které přijmou. Ve virtuální síti LAN firewall ve výchozím nastavení blokuje běžné služby. Ostatní služby, které přijímají spojení na virtuálním rozhraní, mohou být pro spoluhráče dostupné.",
+    "sections": [
+      {
+        "heading": "Nastavení lobby",
+        "body": "Lobby můžeš chránit heslem. Jako hostitel můžeš hráče vyhodit nebo jim zakázat vstup. Odpoj se opuštěním lobby."
+      },
+      {
+        "heading": "Tvoje IP adresa",
+        "body": "Při přímém spojení vidí druhý hráč tvoji IP adresu. V nastavení připojení můžeš zvolit \"Vynutit přenos přes Steam\"."
+      },
+      {
+        "heading": "Diagnostická hlášení",
+        "body": "Ve výchozím nastavení se tě Porthole před odesláním diagnostického hlášení zeptá. Hlášení obsahuje záznam z Porthole a údaje o jeho paměti, se skrytými Steam ID. Dostane ho jen vývojář."
+      }
+    ],
+    "backHome": "Zpět na hlavní stránku"
+  },
+  "downloads": {
+    "version": "Verze",
+    "notes": "Přehled změn",
+    "source": "Zdrojový kód",
+    "macHelp": "Jak spustit na macOS",
+    "macSteps": "Přetáhněte Porthole do Aplikací a zkuste ho otevřít. Pokud ho macOS nedokáže ověřit, zavřete upozornění. V Nastavení systému → Soukromí a zabezpečení povolte otevření Porthole a potvrďte.",
+    "compatibility": "Toto je samostatná verze. Potřebují ji všichni hráči v lobby. Z verze pro Steam se nelze připojit."
+  },
+  "footer": {
+    "links": {
+      "security": "Soukromí a zabezpečení",
+      "steam": "Stránka na Steamu",
+      "support": "Podpořit nás",
+      "github": "GitHub",
+      "discord": "Discord",
+      "studio": "SeStudio",
+      "download": "Stáhnout"
+    },
+    "copyright": "© SeStudio"
+  },
+  "misc": {
+    "changeLanguage": "Změnit jazyk"
+  },
+  "demo": {
+    "heading": "Jeden kód a kamarád je ve hře",
+    "body": "Kamarádi se připojí přes krátký kód, nebo rovnou ze svého seznamu přátel na Steamu.",
+    "caption": "Porthole hostí herní server, zatímco se kamarád připojuje přes Steam.",
+    "scene": {
+      "player": "Hráč",
+      "lines": [
+        "ahoj",
+        "čau",
+        "pojď dál"
+      ],
+      "copy": "Zobrazte kód a zkopírujte ho pro kamaráda",
+      "paste": "Připojte se vložením kódu",
+      "done": "Můžete začít hrát",
+      "latency": "28 ms",
+      "status_hosting": "Hostování",
+      "action_lobby_config": "Nastavení lobby",
+      "action_friends": "Přátelé",
+      "action_leave": "Odejít",
+      "action_support": "Podpořit nás",
+      "members_title": "Členové",
+      "chat_title": "Chat",
+      "chat_input": "zpráva",
+      "action_send": "Odeslat",
+      "ports_sharing": "Sdílení",
+      "card_welcome": "Vítejte v Porthole",
+      "welcome_intro": "Hrajte společně přes Steam. Vyberte, čím chcete začít.",
+      "home_recent_empty": "Zatím jste se k nikomu nepřipojili. Hostitelé, ke kterým se připojíte, se objeví tady.",
+      "card_join": "Připojit se k lobby",
+      "join_code": "Kód pro připojení",
+      "action_join": "Připojit se",
+      "join_tab_browser": "Prohlížeč lobby",
+      "discord_hosting": "Hostuje Minecraft",
+      "approve": "Schvalte porty, které chcete použít",
+      "connect": "Ve hře zadejte místní adresu",
+      "action_approve": "Schválit",
+      "action_approve_all": "Schválit vše",
+      "action_revoke": "Uvolnit",
+      "action_remap": "Přemapovat",
+      "action_broadcast_all": "Vysílat vše",
+      "action_session_approvals": "Schválené (0)"
+    }
+  }
+}

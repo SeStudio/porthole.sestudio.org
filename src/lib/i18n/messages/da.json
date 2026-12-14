@@ -1,0 +1,208 @@
+{
+  "nav": {
+    "how": "Sådan virker det",
+    "faq": "FAQ",
+    "security": "Sikkerhed",
+    "wishlist": "Hent på Steam"
+  },
+  "meta": {
+    "homeTitle": "Spil LAN-spil med venner over nettet | Porthole",
+    "homeDescription": "Spil LAN-spil over internettet, eller del din egen spilserver med Steam-venner. Deltag via Steam eller med en lobbykode. Du behøver hverken portvideresendelse eller en offentlig IP-adresse.",
+    "securityTitle": "Privatliv og sikkerhed - Porthole",
+    "securityDescription": "Når du deler enkelte porte, kan dine venner bruge dem, de accepterer. På det virtuelle LAN blokerer firewallen som standard almindelige tjenester. Andre tjenester, der lytter på det virtuelle netværkskort, kan være tilgængelige for medspillerne.",
+    "ogAlt": "Porthole - deling af lokale porte over Steam"
+  },
+  "hero": {
+    "title": "Spil LAN- og selvhostede spil med",
+    "titleAccent": "venner overalt",
+    "sub": "Start en spilserver på din pc. Hvis spillet leder efter servere på lokalnettet, kan du slå virtuelt LAN til. Dine venner kan slutte sig til din Porthole-lobby via Steam eller med en kode.",
+    "ctaPrimary": "Hent på Steam",
+    "ctaSecondary": "Se hvordan det virker",
+    "note": "Gratis · Windows · macOS · Linux / SteamOS (Steam Deck, Steam Frame)",
+    "badge": "Fås nu på Steam",
+    "points": [
+      "Ingen port forwarding",
+      "Ingen offentlig IP"
+    ]
+  },
+  "how": {
+    "heading": "Din spiltrafik, tunneleret gennem Steam",
+    "body": "Porthole virker også bag NAT og CGNAT. Du behøver hverken en offentlig IP-adresse eller at åbne porte på routeren.",
+    "steps": [
+      {
+        "title": "Opret en lobby",
+        "body": "Start din spilserver, og del dens port. Hvis spillet leder efter andre spillere på lokalnettet, kan du i stedet aktivere virtuelt LAN i lobbyen."
+      },
+      {
+        "title": "Inviter venner",
+        "body": "Vennerne kommer ind med en kort delekode eller fra deres egen Steam-venneliste."
+      },
+      {
+        "title": "Spil sammen",
+        "body": "Dine venner accepterer den delte port og indtaster adressen fra Porthole i spillet. Til LAN-spil slutter I jer alle til det virtuelle LAN fra lobbyen. Dine venner finder så serveren på spillets liste over LAN-servere."
+      }
+    ],
+    "diagram": {
+      "hostTitle": "Dig (vært)",
+      "hostGame": "Spilserver",
+      "guestTitle": "Ven (gæst)",
+      "guestGame": "Vennens spil",
+      "network": "Steams netværk"
+    },
+    "alt": "Porthole forbinder en ven til spilserverens delte port via Steams netværk.",
+    "motion": "Animér diagrammet"
+  },
+  "features": {
+    "heading": "Bygget til at hoste spil for alvor",
+    "items": [
+      {
+        "title": "Spilserverens porte",
+        "body": "Del din spilservers TCP- eller UDP-port. Dine venner ser adressen i Porthole og indtaster den i spillet for at oprette forbindelse."
+      },
+      {
+        "title": "Virtuelt LAN",
+        "body": "Hvis spillet har en liste over LAN-servere, kan du aktivere tilføjelsen Virtuelt LAN. Venner på det samme virtuelle LAN kan finde dit spil på listen."
+      },
+      {
+        "title": "Automatisk portregistrering",
+        "body": "Peg Porthole mod et spil, der kører, så finder den de porte, spillet lytter på. Du slipper for at slå dem op manuelt."
+      },
+      {
+        "title": "Kom ind med kode eller fra vennelisten",
+        "body": "Venner kommer ind med en kort delekode eller direkte fra din Steam-venneliste."
+      },
+      {
+        "title": "Lobbyindstillinger",
+        "body": "Du kan beskytte lobbyen med en adgangskode. Værten kan smide spillere ud af lobbyen eller udelukke dem."
+      },
+      {
+        "title": "Native app og CLI",
+        "body": "En ren app i systembakken til Windows, macOS og Linux/SteamOS plus en kommandolinje, du kan skripte."
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Spørgsmål, besvaret",
+    "items": [
+      {
+        "q": "Skal mine venner også have Porthole?",
+        "a": "Ja. Dine venner installerer Porthole og slutter sig til din lobby."
+      },
+      {
+        "q": "Skal jeg bruge port forwarding eller en offentlig IP?",
+        "a": "Porthole virker også bag NAT og CGNAT. Du behøver hverken en offentlig IP-adresse eller at åbne porte på routeren."
+      },
+      {
+        "q": "Kan jeg spille LAN-spil over nettet med den?",
+        "a": "Hvis spillet har en liste over LAN-servere, kan du aktivere tilføjelsen Virtuelt LAN. Venner på det samme virtuelle LAN kan finde dit spil på listen."
+      },
+      {
+        "q": "Kan de, jeg deler med, se mit netværk eller mine filer?",
+        "a": "Når du deler enkelte porte, kan dine venner bruge dem, de accepterer. På det virtuelle LAN blokerer firewallen som standard almindelige tjenester. Andre tjenester, der lytter på det virtuelle netværkskort, kan være tilgængelige for medspillerne."
+      },
+      {
+        "q": "Hvad med latens?",
+        "a": "Trafikken tunneleres over Steams netværk, enten direkte peer-to-peer eller gennem Valves relay. Forsinkelsen afhænger af forbindelsens vej mellem spillerne."
+      },
+      {
+        "q": "Er det virkelig gratis?",
+        "a": "Ja, det er helt gratis."
+      }
+    ]
+  },
+  "support": {
+    "body": "Det er gratis at være vært og at deltage. Med pakkerne kan du ændre udseendet i Porthole og støtte udviklingen.",
+    "upcoming": "Kommer snart",
+    "packs": {
+      "supporter": "Støt Porthole, og giv din profil i lobbyen et strejf af guld. Vælg et banner og en avatarramme, lad dit navn funkle, eller vis på dit Supporter-mærke, hvornår du fik pakken.",
+      "halloween": "Gør Porthole klar til halloween med fem uhyggelige baggrunde, mærker med små motiver og to animerede navnestile.",
+      "neon": "Neonrør, en synthwave-solnedgang og en bordtenniskamp på banneret i din Porthole-lobby. Lad dit navn lyse violet eller flimre som en gammel glødepære.",
+      "winter": "Giv din Porthole-lobby et vinterpræg med nordlys, snefnug og en lyskæde, der skifter farve. Vælg en ramme til din avatar, og lad dit navn funkle ved siden af."
+    }
+  },
+  "security": {
+    "title": "Privatliv og sikkerhed",
+    "intro": "Når du deler enkelte porte, kan dine venner bruge dem, de accepterer. På det virtuelle LAN blokerer firewallen som standard almindelige tjenester. Andre tjenester, der lytter på det virtuelle netværkskort, kan være tilgængelige for medspillerne.",
+    "sections": [
+      {
+        "heading": "Lobbyindstillinger",
+        "body": "Du kan beskytte lobbyen med en adgangskode. Værten kan smide spillere ud af lobbyen eller udelukke dem. Forlad lobbyen for at afbryde forbindelsen."
+      },
+      {
+        "heading": "Din IP-adresse",
+        "body": "Ved en direkte forbindelse kan den anden spiller se din IP-adresse. Vælg \"Tving relæ\" i forbindelsesindstillingerne, hvis spiltrafikken altid skal gå via Steam."
+      },
+      {
+        "heading": "Diagnoserapporter",
+        "body": "Porthole spørger som standard, før der bliver sendt en diagnoserapport. Rapporten indeholder Portholes log og oplysninger om programmets hukommelsesforbrug. Steam-id’er er skjult. Kun udvikleren modtager rapporten."
+      }
+    ],
+    "backHome": "Tilbage til forsiden"
+  },
+  "downloads": {
+    "version": "Version",
+    "notes": "Ændringer",
+    "source": "Kildekode",
+    "macHelp": "Sådan åbner du på macOS",
+    "macSteps": "Træk Porthole til Programmer, og prøv at åbne det. Luk advarslen, hvis macOS ikke kan bekræfte appen. Gå til Systemindstillinger → Anonymitet & sikkerhed, vælg at åbne Porthole alligevel, og bekræft.",
+    "compatibility": "Dette er den selvstændige udgave. Alle i din lobby skal bruge den. Spillere med Steam-udgaven kan ikke deltage."
+  },
+  "footer": {
+    "links": {
+      "security": "Privatliv og sikkerhed",
+      "steam": "Steam-side",
+      "support": "Støt os",
+      "github": "GitHub",
+      "discord": "Discord",
+      "studio": "SeStudio",
+      "download": "Hent"
+    },
+    "copyright": "© SeStudio"
+  },
+  "misc": {
+    "changeLanguage": "Skift sprog"
+  },
+  "demo": {
+    "heading": "Én delekode, og din ven er inde",
+    "body": "Vennerne kommer ind med en kort delekode eller fra deres egen Steam-venneliste.",
+    "caption": "Porthole hoster en spilserver, mens en ven kobler sig på over Steam.",
+    "scene": {
+      "player": "Spiller",
+      "lines": [
+        "hej",
+        "hejsa",
+        "kom ind"
+      ],
+      "copy": "Vis koden, og kopiér den til en ven",
+      "paste": "Indsæt koden for at deltage",
+      "done": "Så kan I spille",
+      "latency": "28 ms",
+      "status_hosting": "Er vært",
+      "action_lobby_config": "Lobbyindstillinger",
+      "action_friends": "Venner",
+      "action_leave": "Forlad",
+      "action_support": "Støt os",
+      "members_title": "Deltagere",
+      "chat_title": "Chat",
+      "chat_input": "besked",
+      "action_send": "Send",
+      "ports_sharing": "Deler",
+      "card_welcome": "Velkommen til Porthole",
+      "welcome_intro": "Spil sammen over Steam. Vælg en mulighed for at komme i gang.",
+      "home_recent_empty": "Du har ikke deltaget hos nogen endnu. Værter, du deltager hos, vises her.",
+      "card_join": "Deltag i en lobby",
+      "join_code": "Delingskode",
+      "action_join": "Deltag",
+      "join_tab_browser": "Lobbybrowser",
+      "discord_hosting": "Er vært for Minecraft",
+      "approve": "Godkend de porte, du vil bruge",
+      "connect": "Brug den lokale adresse i spillet",
+      "action_approve": "Godkend",
+      "action_approve_all": "Godkend alle",
+      "action_revoke": "Tilbagekald",
+      "action_remap": "Skift port",
+      "action_broadcast_all": "Broadcast alle",
+      "action_session_approvals": "Godkendt (0)"
+    }
+  }
+}
